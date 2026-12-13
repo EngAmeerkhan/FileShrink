@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t">
+  <title id="t">WhatsApp link generator: a phone number and message turned into a wa.me chat link and QR code</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eff6ff"/><stop offset="1" stop-color="#f8fafc"/></linearGradient>
+    <linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="0.5" stop-color="#ec4899"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+    <filter id="bl"><feGaussianBlur stdDeviation="6"/></filter>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1120" cy="70" r="160" fill="#2563eb" opacity="0.05"/><circle cx="80" cy="600" r="120" fill="#2563eb" opacity="0.05"/>
+  <g transform="translate(70 62)"><rect width="56" height="56" rx="14" fill="#2563eb"/>
+    <g transform="scale(1.75)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19.5A8.5 8.5 0 0 1 20.5 12h1.8a5 5 0 0 1 2.7 9.2"/><path d="M16 16v10"/><path d="m12 22 4 4 4-4"/></g>
+    <text x="74" y="40" font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a">FileShrink</text></g>
+  <g font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif">
+    <text x="70" y="236" font-size="58" font-weight="800" fill="#0f172a">WhatsApp Link</text>
+    <text x="70" y="306" font-size="58" font-weight="800" fill="#2563eb">Generator</text>
+    <text x="70" y="372" font-size="26" fill="#475569">One tap opens a chat with you</text>
+    <g font-size="21" font-weight="700" fill="#16a34a"><rect x="70" y="430" width="74" height="46" rx="23" fill="#dcfce7"/><text x="107" y="460" text-anchor="middle">Free</text><rect x="158.0" y="430" width="136" height="46" rx="23" fill="#dcfce7"/><text x="226" y="460" text-anchor="middle">No signup</text><rect x="308.5" y="430" width="136" height="46" rx="23" fill="#dcfce7"/><text x="377" y="460" text-anchor="middle">No upload</text></g>
+    <text x="70" y="548" font-size="21" fill="#64748b">fileshrink · works on any phone or computer</text>
+  </g>
+  <g font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif"><g filter="url(#sh)"><rect x="625" y="140" width="230" height="270" rx="18" fill="#fff" stroke="#e2e8f0" stroke-width="1"/></g><g filter="url(#sh)"><rect x="925" y="140" width="230" height="270" rx="18" fill="#fff" stroke="#bbf7d0" stroke-width="2"/></g><line x1="868" y1="275" x2="912" y2="275" stroke="#2563eb" stroke-width="6" stroke-linecap="round" marker-end="url(#ah)"/><text x="650" y="180" font-size="14" fill="#64748b">Phone number</text><rect x="650" y="186" width="180" height="26" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="658" y="204" font-size="15" fill="#0f172a">+92 300 XXXXXXX</text><text x="650" y="226" font-size="14" fill="#64748b">Message</text><rect x="650" y="232" width="180" height="26" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="658" y="250" font-size="15" fill="#0f172a">Hi! I want to order</text><rect x="950" y="180" width="180" height="56" rx="16" fill="#dcfce7"/><path d="M970 236 l-6 18 l22 -18 z" fill="#dcfce7"/><text x="966" y="215.0" font-size="19" font-weight="600" fill="#166534">Hi! I want to order</text><text x="950" y="290" font-size="15" fill="#2563eb" font-weight="700">wa.me/92300XXXXXXX</text><text x="740.0" y="392" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">Number and message</text><text x="1040.0" y="392" font-size="19" font-weight="800" fill="#16a34a" text-anchor="middle">Chat link ✓</text></g>
+</svg>
