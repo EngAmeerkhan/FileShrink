@@ -27,24 +27,24 @@
 | `/extract-pages-from-pdf/` | **extract pages from pdf** | Extract Pages from PDF in 3 Steps - Free \| FileShrink | FileShrink | 53 | 49 | 153 | Yes | Yes | Yes | Yes |
 | `/gpa-calculator/` | **gpa calculator** | GPA Calculator (4.0 Scale, Editable) - Free \| FileShrink | FileShrink | 56 | 41 | 152 | Yes | Yes | Yes | Yes |
 | `/heic-to-jpg/` | **heic to jpg** | HEIC to JPG in 3 Steps - Free Online \| FileShrink | FileShrink | 49 | 38 | 146 | Yes | Yes | Yes | Yes |
-| `/house-construction-cost-calculator/` | **house construction cost calculator** | House Construction Cost Calculator - Free | FileShrink | House Construction Cost Calculator | 54 | 145 | Yes | Yes | Yes | Yes |
+| `/house-construction-cost-calculator/` | **house construction cost calculator** | House Construction Cost Calculator - 100% Free \| FileShrink | FileShrink | 59 | 54 | 145 | Yes | Yes | Yes | Yes |
 | `/images-to-pdf/` | **images to pdf** | Images to PDF - A4 or Fit to Photo, Free \| FileShrink | FileShrink | 53 | 40 | 152 | Yes | Yes | Yes | Yes |
 | `/` | **free online tools** | Free Online Tools for Image, PDF & Students | FileShrink | Free Online Tools for Files, Students &amp; Daily Tasks | 56 | 158 | Yes | Yes | Yes | Yes |
-| `/installment-calculator/` | **installment calculator** | Installment Calculator - Free Online | FileShrink | Installment Calculator | 49 | 146 | Yes | Yes | Yes | Yes |
+| `/installment-calculator/` | **installment calculator** | Installment Calculator in 2 Steps - Free Online \| FileShrink | FileShrink | 60 | 49 | 146 | Yes | Yes | Yes | Yes |
 | `/jpeg-to-png/` | **jpeg to png** | JPEG to PNG in 3 Steps - Free Online \| FileShrink | FileShrink | 49 | 38 | 146 | Yes | Yes | Yes | Yes |
 | `/merge-pdf-files/` | **merge pdf files** | Merge PDF Files - Combine 2 or More PDFs Free \| FileShrink | FileShrink | 58 | 42 | 150 | Yes | Yes | Yes | Yes |
 | `/passport-photo-size-in-pixels/` | **passport photo size in pixels** | Passport Photo Size in Pixels (35x45mm) - Free \| FileShrink | FileShrink | 59 | 56 | 145 | Yes | Yes | Yes | Yes |
-| `/payment-receipt-format/` | **payment receipt format** | Payment Receipt Format - Free Online | FileShrink | Payment Receipt Format | 49 | 155 | Yes | Yes | Yes | Yes |
+| `/payment-receipt-format/` | **payment receipt format** | Payment Receipt Format - Free PDF in 3 Steps \| FileShrink | FileShrink | 57 | 49 | 155 | Yes | Yes | Yes | Yes |
 | `/pdf-to-jpg-converter/` | **pdf to jpg converter** | PDF to JPG Converter - All Pages in 1 ZIP Free \| FileShrink | FileShrink | 59 | 47 | 149 | Yes | Yes | Yes | Yes |
 | `/pdf-to-png/` | **pdf to png** | PDF to PNG in 3 Steps - Free Online \| FileShrink | FileShrink | 48 | 37 | 151 | Yes | Yes | Yes | Yes |
 | `/percentage-calculator/` | **percentage calculator** | Percentage Calculator - 4 Modes in 1, Free \| FileShrink | FileShrink | 55 | 48 | 152 | Yes | Yes | Yes | Yes |
-| `/plot-price-calculator/` | **plot price calculator** | Plot Price Calculator - Free Online | FileShrink | Plot Price Calculator | 48 | 146 | Yes | Yes | Yes | Yes |
+| `/plot-price-calculator/` | **plot price calculator** | Plot Price Calculator for 3 Marla Sizes - Free \| FileShrink | FileShrink | 59 | 48 | 146 | Yes | Yes | Yes | Yes |
 | `/png-to-jpg-converter/` | **png to jpg converter** | PNG to JPG Converter in 3 Steps - Free \| FileShrink | FileShrink | 51 | 47 | 154 | Yes | Yes | Yes | Yes |
 | `/pomodoro-timer/` | **pomodoro timer** | Pomodoro Timer - 25/5 Study Sessions, Free \| FileShrink | FileShrink | 55 | 41 | 158 | Yes | Yes | Yes | Yes |
 | `/privacy-policy/` | **privacy policy** | Privacy Policy - FileShrink | Privacy Policy | 27 | 148 | Yes | Yes | Yes | Yes |
 | `/reduce-image-size-in-kb/` | **reduce image size in kb** | Reduce Image Size in KB (5 to 10000 KB) - Free \| FileShrink | FileShrink | 59 | 50 | 155 | Yes | Yes | Yes | Yes |
 | `/remove-pages-from-pdf/` | **remove pages from pdf** | Remove Pages from PDF in 3 Steps - Free \| FileShrink | FileShrink | 52 | 48 | 148 | Yes | Yes | Yes | Yes |
-| `/rent-receipt-generator/` | **rent receipt generator** | Rent Receipt Generator - Free Online | FileShrink | Rent Receipt Generator | 49 | 154 | Yes | Yes | Yes | Yes |
+| `/rent-receipt-generator/` | **rent receipt generator** | Rent Receipt Generator in 3 Steps - Free PDF \| FileShrink | FileShrink | 57 | 49 | 154 | Yes | Yes | Yes | Yes |
 | `/signature-resizer/` | **signature resizer** | Signature Resizer 140x60 & 200x80 - Free Online \| FileShrink | FileShrink | 60 | 44 | 144 | Yes | Yes | Yes | Yes |
 | `/split-pdf/` | **split pdf** | Split PDF in 3 Steps - Free Online \| FileShrink | FileShrink | 47 | 36 | 145 | Yes | Yes | Yes | Yes |
 | `/terms/` | **terms of service** | Terms of Service - FileShrink | Terms of Service | 29 | 48 | Yes | Yes | Yes | Yes |
@@ -64,9 +64,9 @@
 | `/crop-pdf/` | **crop pdf** (Secondaries: (*) crop pdf pages, (*) crop pdf online) | Crop PDF Margins in 3 Steps - Free Online \| FileShrink | Crop PDF | 54 | 154 | Yes | Yes | Yes | Yes |
 | `/add-signature-to-pdf/` | **add signature to pdf** (Secondaries: sign pdf online, (*) sign pdf on mobile) | Add Signature to PDF in 3 Steps - Free \| FileShrink | Add Signature to PDF | 51 | 154 | Yes | Yes | Yes | Yes |
 | `/add-watermark-to-pdf/` | **add watermark to pdf** (Secondaries: (*) pdf watermark, (*) watermark pdf online) | Add Watermark to PDF in 3 Steps - Free \| FileShrink | Add Watermark to PDF | 51 | 148 | Yes | Yes | Yes | Yes |
-| `/loan-calculator/` | **loan calculator** (Secondaries: emi calculator, (*) loan payment calculator, (*) monthly payment calculator) | Loan Calculator - Free Online \| FileShrink | Loan Calculator | 42 | 154 | Yes | Yes | Yes | Yes |
+| `/loan-calculator/` | **loan calculator** (Secondaries: emi calculator, (*) loan payment calculator, (*) monthly payment calculator) | Loan Calculator with Schedule in 2 Steps - Free \| FileShrink | Loan Calculator | 60 | 154 | Yes | Yes | Yes | Yes |
 | `/average-calculator/` | **average calculator** (Secondaries: (*) mean median mode calculator, (*) average of numbers) | Average Calculator - 4 Stats in 1, Free Online \| FileShrink | Average Calculator | 59 | 150 | Yes | Yes | Yes | Yes |
-| `/discount-calculator/` | **discount calculator** (Secondaries: (*) sale price calculator, (*) percentage discount calculator) | Discount Calculator - Free Online \| FileShrink | Discount Calculator | 47 | 154 | Yes | Yes | Yes | Yes |
+| `/discount-calculator/` | **discount calculator** (Secondaries: (*) sale price calculator, (*) percentage discount calculator) | Discount Calculator in 2 Steps - Free Online \| FileShrink | Discount Calculator | 57 | 154 | Yes | Yes | Yes | Yes |
 | `/weighted-grade-calculator/` | **weighted grade calculator** (Secondaries: (*) weighted average calculator, (*) grade weight calculator) | Weighted Grade Calculator in 2 Steps - Free \| FileShrink | Weighted Grade Calculator | 56 | 150 | Yes | Yes | Yes | Yes |
 | `/final-grade-calculator/` | **final grade calculator** (Secondaries: (*) final exam grade calculator, (*) what do i need on my final) | Final Grade Calculator in 2 Steps - Free Online \| FileShrink | Final Grade Calculator | 60 | 151 | Yes | Yes | Yes | Yes |
 | `/hijri-date-converter/` | **hijri date converter** (Secondaries: islamic date converter, english to hijri date) | Hijri Date Converter with ±2 Day Adjust - Free \| FileShrink | Hijri Date Converter | 59 | 151 | Yes | Yes | Yes | Yes |
@@ -76,7 +76,7 @@
 | `/fancy-text-generator/` | **fancy text generator** (Secondaries: stylish name generator, (*) stylish text generator) | Fancy Text Generator - 19 Font Styles, Free \| FileShrink | Fancy Text Generator | 56 | 147 | Yes | Yes | Yes | Yes |
 | `/case-converter/` | **case converter** (Secondaries: (*) uppercase to lowercase, (*) title case converter) | Case Converter - 12 Text Cases, Free Online \| FileShrink | Case Converter | 56 | 147 | Yes | Yes | Yes | Yes |
 | `/remove-duplicate-lines/` | **remove duplicate lines** (Secondaries: (*) remove duplicate lines online, (*) delete duplicate lines) | Remove Duplicate Lines in 2 Steps - Free Online \| FileShrink | Remove Duplicate Lines | 60 | 152 | Yes | Yes | Yes | Yes |
-| `/quotation-maker/` | **quotation maker** (Secondaries: (*) quotation format, (*) price quotation template) | Quotation Maker - Free Online \| FileShrink | Quotation Maker | 44 | 153 | Yes | Yes | Yes | Yes |
-| `/invoice-generator/` | **invoice generator** (Secondaries: (*) free invoice generator, (*) invoice maker) | Invoice Generator - Free Online \| FileShrink | Invoice Generator | 44 | 151 | Yes | Yes | Yes | Yes |
+| `/quotation-maker/` | **quotation maker** (Secondaries: (*) quotation format, (*) price quotation template) | Quotation Maker - Free PDF Quote in 3 Steps \| FileShrink | Quotation Maker | 56 | 153 | Yes | Yes | Yes | Yes |
+| `/invoice-generator/` | **invoice generator** (Secondaries: (*) free invoice generator, (*) invoice maker) | Invoice Generator - Free PDF Invoice in 3 Steps \| FileShrink | Invoice Generator | 60 | 151 | Yes | Yes | Yes | Yes |
 
 
