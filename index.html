@@ -38,7 +38,7 @@
     /* Homepage Custom Elements */
     .hero-section {
       text-align: center;
-      padding: 1.5rem 0 2rem 0;
+      padding: 2.5rem 0 0.25rem 0;
     }
     .hero-title {
       font-size: 2rem;
@@ -57,7 +57,7 @@
       font-size: 0.9375rem;
       color: var(--primary);
       font-weight: 600;
-      margin-bottom: 1.5rem;
+      margin-bottom: 0;
     }
 
     /* Size Picker Box */
@@ -101,10 +101,15 @@
       border-color: var(--primary);
     }
     .picker-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
       gap: 10px;
+      max-width: 1100px;
+      margin: 0 auto;
     }
+    .picker-grid .picker-link-card { flex: 0 0 128px; }
+    @media (max-width: 599px) { .picker-grid .picker-link-card { flex: 0 0 calc(33.333% - 7px); } }
     .picker-link-card {
       background-color: var(--bg-primary);
       border: 1px solid var(--border-color);
@@ -162,28 +167,52 @@
     }
 
     /* Large Tool Cards */
+    main.home-main > .container > section[id] { margin-top: 3.5rem; scroll-margin-top: 84px; }
     .section-header {
-      margin-bottom: 1.25rem;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 0.35rem 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border-color);
     }
     .section-header h2 {
       margin: 0;
-      font-size: 1.5rem;
+      font-size: 1.6rem;
+      letter-spacing: -0.01em;
+    }
+    .section-count {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      background-color: var(--primary-light);
+      border-radius: 999px;
+      padding: 4px 12px;
+      white-space: nowrap;
+    }
+    .section-desc {
+      grid-column: 1 / -1;
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.95rem;
     }
     .large-tool-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 16px;
-      margin-bottom: 2.5rem;
+      margin-bottom: 0;
     }
     .large-tool-card {
       background-color: var(--bg-surface);
       border: 1px solid var(--border-color);
       border-radius: var(--radius-lg);
       padding: 1.25rem;
+      position: relative;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 14px;
+      gap: 16px;
       box-shadow: var(--shadow-sm);
       transition: all 0.2s ease;
     }
@@ -213,8 +242,20 @@
       font-weight: 700;
       color: var(--text-main);
       margin-bottom: 4px;
-      text-transform: lowercase;
+      font-size: 1.05rem;
+      line-height: 1.3;
     }
+    .tool-open-link {
+      align-self: flex-start;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--primary);
+      text-decoration: none;
+      padding-left: 56px;
+    }
+    .tool-open-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+    .large-tool-card:hover .tool-open-link { text-decoration: underline; }
+    .large-tool-card:focus-within { outline: 2px solid var(--primary); outline-offset: 2px; }
     .tool-desc {
       font-size: 0.875rem;
       color: var(--text-muted);
@@ -240,6 +281,9 @@
       .large-tool-grid {
         grid-template-columns: repeat(2, 1fr);
       }
+    }
+    @media (min-width: 1000px) {
+      .large-tool-grid { grid-template-columns: repeat(3, 1fr); }
     }
   </style>
 
@@ -511,14 +555,14 @@
   </header>
 
   <!-- Main Content Area -->
-  <main class="main-content">
+  <main class="main-content home-main">
     <div class="container">
 
       <!-- Hero Section -->
       <section class="hero-section">
         <h1 class="hero-title">Compress Image and PDF to Exact KB, Free</h1>
         <p class="hero-subtitle">Shrink photos, signatures and PDF forms to the size a portal asks for. Plus 70+ free tools to convert files, calculate GPA and make receipts, all inside your browser.</p>
-        <p class="hero-usecases">Perfect for students, job applicants, exam portals, and everyday work.</p>
+        <p class="hero-usecases">Compress image and PDF files for job, exam and admission forms, or everyday work.</p>
       </section>
 
       <!-- Instant Tool Search -->
@@ -680,6 +724,8 @@
       <section id="image-tools" aria-labelledby="imageToolsTitle">
         <div class="section-header">
           <h2 id="imageToolsTitle">Image Tools</h2>
+          <span class="section-count">18 tools</span>
+          <p class="section-desc">Compress photos to an exact KB size, resize for forms and social media, and edit images.</p>
         </div>
         <div class="large-tool-grid">
           <div class="large-tool-card">
@@ -688,11 +734,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">compress image to 20kb</h3>
+                <h3 class="tool-title">Compress Image to 20KB</h3>
                 <p class="tool-desc">Reduce photo size for strict government application portals.</p>
               </div>
             </div>
-            <a href="/compress-image-to-20kb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/compress-image-to-20kb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -701,11 +747,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">compress image to 30kb</h3>
+                <h3 class="tool-title">Compress Image to 30KB</h3>
                 <p class="tool-desc">Fit exam and admission photo requirements under 30 KB.</p>
               </div>
             </div>
-            <a href="/compress-image-to-30kb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/compress-image-to-30kb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -714,11 +760,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">compress image to 50kb</h3>
+                <h3 class="tool-title">Compress Image to 50KB</h3>
                 <p class="tool-desc">Standard size for job portals, exams, and ID submission.</p>
               </div>
             </div>
-            <a href="/compress-image-to-50kb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/compress-image-to-50kb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -727,11 +773,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">compress image to 100kb</h3>
+                <h3 class="tool-title">Compress Image to 100KB</h3>
                 <p class="tool-desc">Great balance of small file size and clear picture readability.</p>
               </div>
             </div>
-            <a href="/compress-image-to-100kb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/compress-image-to-100kb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -740,11 +786,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">compress image to 150kb</h3>
+                <h3 class="tool-title">Compress Image to 150KB</h3>
                 <p class="tool-desc">Fast photo compression for online recruitment and test forms.</p>
               </div>
             </div>
-            <a href="/compress-image-to-150kb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/compress-image-to-150kb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -753,11 +799,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">compress image to 200kb</h3>
+                <h3 class="tool-title">Compress Image to 200KB</h3>
                 <p class="tool-desc">High-clarity photo compression for visa and passport portals.</p>
               </div>
             </div>
-            <a href="/compress-image-to-200kb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/compress-image-to-200kb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -766,11 +812,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">compress image to 500kb</h3>
+                <h3 class="tool-title">Compress Image to 500KB</h3>
                 <p class="tool-desc">High resolution compression for certificates and clear profile photos.</p>
               </div>
             </div>
-            <a href="/compress-image-to-500kb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/compress-image-to-500kb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -779,11 +825,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">reduce image size in kb</h3>
+                <h3 class="tool-title">Reduce Image Size in KB</h3>
                 <p class="tool-desc">Custom size tool to type any exact target size in KB.</p>
               </div>
             </div>
-            <a href="/reduce-image-size-in-kb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/reduce-image-size-in-kb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -792,11 +838,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">signature resizer</h3>
+                <h3 class="tool-title">Signature Resizer</h3>
                 <p class="tool-desc">Resize signature pixels (140x60, 200x80) and shrink file size.</p>
               </div>
             </div>
-            <a href="/signature-resizer/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/signature-resizer/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -805,11 +851,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M20 21a8 8 0 1 0-16 0"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">passport photo size in pixels</h3>
+                <h3 class="tool-title">Passport Photo Size in Pixels</h3>
                 <p class="tool-desc">Format photos in 35x45mm, 2x2 inch, or custom cm & pixel sizes.</p>
               </div>
             </div>
-            <a href="/passport-photo-size-in-pixels/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/passport-photo-size-in-pixels/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -818,11 +864,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">cnic front and back in one page</h3>
+                <h3 class="tool-title">CNIC Front and Back in One Page</h3>
                 <p class="tool-desc">Combine front and back ID card images onto one A4 page for printing.</p>
               </div>
             </div>
-            <a href="/cnic-front-and-back-in-one-page/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/cnic-front-and-back-in-one-page/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -831,11 +877,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"></path><rect width="14" height="12" x="2" y="6" rx="2" ry="2"></rect></svg>
               </div>
               <div>
-                <h3 class="tool-title">youtube thumbnail size</h3>
+                <h3 class="tool-title">YouTube Thumbnail Size</h3>
                 <p class="tool-desc">Format 1280x720 video covers with 16:9 crop or blurred letterbox fit.</p>
               </div>
             </div>
-            <a href="/youtube-thumbnail-size/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/youtube-thumbnail-size/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -844,11 +890,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">instagram profile picture size</h3>
+                <h3 class="tool-title">Instagram Profile Picture Size</h3>
                 <p class="tool-desc">Circle avatar preview with standard post size presets (1:1, 4:5, 1.91:1).</p>
               </div>
             </div>
-            <a href="/instagram-profile-picture-size/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/instagram-profile-picture-size/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -857,11 +903,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">whatsapp dp size</h3>
+                <h3 class="tool-title">WhatsApp DP Size</h3>
                 <p class="tool-desc">Fit full portraits to 640x640 square DP with no-crop background or Status story.</p>
               </div>
             </div>
-            <a href="/whatsapp-dp-size/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/whatsapp-dp-size/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -870,11 +916,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect></svg>
               </div>
               <div>
-                <h3 class="tool-title">make photo square</h3>
+                <h3 class="tool-title">Make Photo Square</h3>
                 <p class="tool-desc">Convert pictures to 1:1 square ratio with blurred, white, or black background.</p>
               </div>
             </div>
-            <a href="/make-photo-square/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/make-photo-square/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -883,11 +929,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"></rect><rect width="10" height="10" x="7" y="7" rx="1"></rect></svg>
               </div>
               <div>
-                <h3 class="tool-title">add white border to photo</h3>
+                <h3 class="tool-title">Add White Border to Photo</h3>
                 <p class="tool-desc">Frame photos with elegant white or custom borders, with square padding option.</p>
               </div>
             </div>
-            <a href="/add-white-border-to-photo/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/add-white-border-to-photo/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -896,11 +942,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a10 10 0 0 1 0 20Z" fill="currentColor"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">black and white photo converter</h3>
+                <h3 class="tool-title">Black and White Photo Converter</h3>
                 <p class="tool-desc">Convert color photos to monochrome grayscale with contrast & threshold control.</p>
               </div>
             </div>
-            <a href="/black-and-white-photo-converter/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/black-and-white-photo-converter/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -909,11 +955,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 1 9 9"></path><path d="M12 7a5 5 0 0 1 5 5"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">blur image online</h3>
+                <h3 class="tool-title">Blur Image Online</h3>
                 <p class="tool-desc">Blur photos or draw boxes over faces and confidential text without uploading.</p>
               </div>
             </div>
-            <a href="/blur-image-online/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/blur-image-online/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>
@@ -923,6 +969,8 @@
       <section id="pdf-tools" aria-labelledby="pdfToolsTitle">
         <div class="section-header">
           <h2 id="pdfToolsTitle">PDF Tools</h2>
+          <span class="section-count">16 tools</span>
+          <p class="section-desc">Compress, merge, split, sign and organise PDF files without uploading them.</p>
         </div>
         <div class="large-tool-grid">
           <div class="large-tool-card">
@@ -931,11 +979,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">compress pdf to 100kb</h3>
+                <h3 class="tool-title">Compress PDF to 100KB</h3>
                 <p class="tool-desc">Ultra-compact PDF document compressor for strict web forms.</p>
               </div>
             </div>
-            <a href="/compress-pdf-to-100kb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/compress-pdf-to-100kb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -944,11 +992,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">compress pdf to 200kb</h3>
+                <h3 class="tool-title">Compress PDF to 200KB</h3>
                 <p class="tool-desc">Popular size limit for university applications and marksheets.</p>
               </div>
             </div>
-            <a href="/compress-pdf-to-200kb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/compress-pdf-to-200kb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -957,11 +1005,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">compress pdf to 500kb</h3>
+                <h3 class="tool-title">Compress PDF to 500KB</h3>
                 <p class="tool-desc">Ideal for CVs, resumes, multi-page scanned forms, and contracts.</p>
               </div>
             </div>
-            <a href="/compress-pdf-to-500kb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/compress-pdf-to-500kb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -970,11 +1018,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">compress pdf to 1mb</h3>
+                <h3 class="tool-title">Compress PDF to 1MB</h3>
                 <p class="tool-desc">Reduce large PDF documents for fast email attachments.</p>
               </div>
             </div>
-            <a href="/compress-pdf-to-1mb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/compress-pdf-to-1mb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -983,11 +1031,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">compress pdf to 2mb</h3>
+                <h3 class="tool-title">Compress PDF to 2MB</h3>
                 <p class="tool-desc">Compress multi-page documents under 2 MB with high clarity.</p>
               </div>
             </div>
-            <a href="/compress-pdf-to-2mb/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/compress-pdf-to-2mb/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -996,11 +1044,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">merge pdf files</h3>
+                <h3 class="tool-title">Merge PDF Files</h3>
                 <p class="tool-desc">Combine multiple PDF files into one with selectable text kept.</p>
               </div>
             </div>
-            <a href="/merge-pdf-files/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/merge-pdf-files/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1009,11 +1057,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="8" y1="13" x2="16" y2="13"></line><line x1="12" y1="9" x2="12" y2="17"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">split pdf</h3>
+                <h3 class="tool-title">Split PDF</h3>
                 <p class="tool-desc">Split PDF pages by custom range or extract every page to ZIP.</p>
               </div>
             </div>
-            <a href="/split-pdf/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/split-pdf/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1022,11 +1070,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">extract pages from pdf</h3>
+                <h3 class="tool-title">Extract Pages from PDF</h3>
                 <p class="tool-desc">Select specific pages to extract into a new standalone PDF.</p>
               </div>
             </div>
-            <a href="/extract-pages-from-pdf/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/extract-pages-from-pdf/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1035,11 +1083,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="9" y1="15" x2="15" y2="15"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">remove pages from pdf</h3>
+                <h3 class="tool-title">Remove Pages from PDF</h3>
                 <p class="tool-desc">Delete unwanted pages and download the remaining clean PDF.</p>
               </div>
             </div>
-            <a href="/remove-pages-from-pdf/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/remove-pages-from-pdf/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1048,11 +1096,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">add page numbers to pdf</h3>
+                <h3 class="tool-title">Add Page Numbers to PDF</h3>
                 <p class="tool-desc">Insert custom page numbers into your PDF with selectable vector text.</p>
               </div>
             </div>
-            <a href="/add-page-numbers-to-pdf/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/add-page-numbers-to-pdf/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1061,11 +1109,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">pdf to text</h3>
+                <h3 class="tool-title">PDF to Text</h3>
                 <p class="tool-desc">Extract selectable text from digital PDF pages instantly without uploads.</p>
               </div>
             </div>
-            <a href="/pdf-to-text/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/pdf-to-text/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1074,11 +1122,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">rotate pdf</h3>
+                <h3 class="tool-title">Rotate PDF</h3>
                 <p class="tool-desc">Rotate individual PDF pages or entire documents permanently.</p>
               </div>
             </div>
-            <a href="/rotate-pdf/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/rotate-pdf/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1087,11 +1135,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">reorder pdf pages</h3>
+                <h3 class="tool-title">Reorder PDF Pages</h3>
                 <p class="tool-desc">Rearrange, duplicate, or delete PDF pages with visual drag and drop.</p>
               </div>
             </div>
-            <a href="/reorder-pdf-pages/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/reorder-pdf-pages/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1100,11 +1148,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v14a2 2 0 0 0 2 2h14"></path><path d="M18 22V8a2 2 0 0 0-2-2H2"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">crop pdf</h3>
+                <h3 class="tool-title">Crop PDF</h3>
                 <p class="tool-desc">Trim margins and crop PDF page borders visually or with numeric coordinates.</p>
               </div>
             </div>
-            <a href="/crop-pdf/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/crop-pdf/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1113,11 +1161,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">add signature to pdf</h3>
+                <h3 class="tool-title">Add Signature to PDF</h3>
                 <p class="tool-desc">Draw, type, or upload your signature directly onto PDF document pages.</p>
               </div>
             </div>
-            <a href="/add-signature-to-pdf/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/add-signature-to-pdf/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1126,11 +1174,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">add watermark to pdf</h3>
+                <h3 class="tool-title">Add Watermark to PDF</h3>
                 <p class="tool-desc">Stamp text or logos over or behind PDF pages with custom opacity and rotation.</p>
               </div>
             </div>
-            <a href="/add-watermark-to-pdf/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/add-watermark-to-pdf/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>
@@ -1139,6 +1187,8 @@
       <section id="converters" aria-labelledby="convertersTitle">
         <div class="section-header">
           <h2 id="convertersTitle">Converters</h2>
+          <span class="section-count">9 tools</span>
+          <p class="section-desc">Change file formats in one click: HEIC, WebP, PNG, JPG and PDF, plus Hijri dates.</p>
         </div>
         <div class="large-tool-grid">
           <div class="large-tool-card">
@@ -1147,11 +1197,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">jpeg to png</h3>
+                <h3 class="tool-title">JPEG to PNG</h3>
                 <p class="tool-desc">Convert JPEG photos into high quality lossless PNG format.</p>
               </div>
             </div>
-            <a href="/jpeg-to-png/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/jpeg-to-png/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1160,11 +1210,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">png to jpg converter</h3>
+                <h3 class="tool-title">PNG to JPG Converter</h3>
                 <p class="tool-desc">Convert PNGs to JPG with clean white background and quality slider.</p>
               </div>
             </div>
-            <a href="/png-to-jpg-converter/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/png-to-jpg-converter/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1173,11 +1223,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">heic to jpg</h3>
+                <h3 class="tool-title">HEIC to JPG</h3>
                 <p class="tool-desc">Convert Apple iPhone HEIC pictures to standard JPG format.</p>
               </div>
             </div>
-            <a href="/heic-to-jpg/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/heic-to-jpg/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1186,11 +1236,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">webp to jpg</h3>
+                <h3 class="tool-title">WebP to JPG</h3>
                 <p class="tool-desc">Convert WebP pictures to universally compatible JPG images.</p>
               </div>
             </div>
-            <a href="/webp-to-jpg/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/webp-to-jpg/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1199,11 +1249,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">webp to png</h3>
+                <h3 class="tool-title">WebP to PNG</h3>
                 <p class="tool-desc">Convert WebP graphics into lossless transparent PNG images.</p>
               </div>
             </div>
-            <a href="/webp-to-png/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/webp-to-png/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1212,11 +1262,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">pdf to jpg converter</h3>
+                <h3 class="tool-title">PDF to JPG Converter</h3>
                 <p class="tool-desc">Render PDF pages into clear JPG pictures with batch ZIP download.</p>
               </div>
             </div>
-            <a href="/pdf-to-jpg-converter/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/pdf-to-jpg-converter/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1225,11 +1275,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">pdf to png</h3>
+                <h3 class="tool-title">PDF to PNG</h3>
                 <p class="tool-desc">Extract PDF pages as ultra sharp lossless PNG images.</p>
               </div>
             </div>
-            <a href="/pdf-to-png/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/pdf-to-png/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1238,11 +1288,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">image to pdf</h3>
+                <h3 class="tool-title">Image to PDF</h3>
                 <p class="tool-desc">Scan to PDF and combine multiple images to one PDF document.</p>
               </div>
             </div>
-            <a href="/images-to-pdf/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/images-to-pdf/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <div class="large-tool-card">
@@ -1251,11 +1301,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">hijri date converter</h3>
+                <h3 class="tool-title">Hijri Date Converter</h3>
                 <p class="tool-desc">Convert between Gregorian solar dates and Islamic Umm al-Qura Hijri dates with moon sighting adjustments.</p>
               </div>
             </div>
-            <a href="/hijri-date-converter/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/hijri-date-converter/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>
@@ -1264,6 +1314,8 @@
       <section id="generator-tools" aria-labelledby="generatorToolsTitle">
         <div class="section-header">
           <h2 id="generatorToolsTitle">QR &amp; Barcode Generators</h2>
+          <span class="section-count">3 tools</span>
+          <p class="section-desc">Make WiFi QR codes, barcodes and WhatsApp chat links.</p>
         </div>
         <div class="large-tool-grid">
           <!-- Wi-Fi QR Code Generator -->
@@ -1273,11 +1325,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">wifi qr code generator</h3>
+                <h3 class="tool-title">WiFi QR Code Generator</h3>
                 <p class="tool-desc">Generate printable Wi-Fi login QR codes for instant smartphone scan and connect.</p>
               </div>
             </div>
-            <a href="/wifi-qr-code-generator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/wifi-qr-code-generator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- Barcode Generator -->
@@ -1287,11 +1339,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v14"></path><path d="M8 5v14"></path><path d="M12 5v14"></path><path d="M17 5v14"></path><path d="M21 5v14"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">barcode generator</h3>
+                <h3 class="tool-title">Barcode Generator</h3>
                 <p class="tool-desc">Create Code 128, EAN-13, UPC-A, and Code 39 barcodes with automated check digits.</p>
               </div>
             </div>
-            <a href="/barcode-generator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/barcode-generator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- WhatsApp Link Generator -->
@@ -1301,11 +1353,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">whatsapp link generator</h3>
+                <h3 class="tool-title">WhatsApp Link Generator</h3>
                 <p class="tool-desc">Create direct WhatsApp click-to-chat links and QR codes with custom greeting messages.</p>
               </div>
             </div>
-            <a href="/whatsapp-link-generator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/whatsapp-link-generator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>
@@ -1314,6 +1366,8 @@
       <section id="text-tools" aria-labelledby="textToolsTitle">
         <div class="section-header">
           <h2 id="textToolsTitle">Text &amp; Writing Tools</h2>
+          <span class="section-count">3 tools</span>
+          <p class="section-desc">Clean, restyle and reformat text in seconds.</p>
         </div>
         <div class="large-tool-grid">
           <!-- Fancy Text Generator -->
@@ -1323,11 +1377,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3"></path><path d="M9 20h6"></path><path d="M12 4v16"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">fancy text generator</h3>
+                <h3 class="tool-title">Fancy Text Generator</h3>
                 <p class="tool-desc">Convert plain text into 19 aesthetic unicode font styles, script, fraktur, and bold letters.</p>
               </div>
             </div>
-            <a href="/fancy-text-generator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/fancy-text-generator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- Case Converter -->
@@ -1337,11 +1391,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" y1="20" x2="15" y2="20"></line><line x1="12" y1="4" x2="12" y2="20"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">case converter</h3>
+                <h3 class="tool-title">Case Converter</h3>
                 <p class="tool-desc">Quickly convert text between UPPERCASE, lowercase, Title Case, Sentence case, and camelCase.</p>
               </div>
             </div>
-            <a href="/case-converter/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/case-converter/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- Remove Duplicate Lines -->
@@ -1351,11 +1405,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">remove duplicate lines</h3>
+                <h3 class="tool-title">Remove Duplicate Lines</h3>
                 <p class="tool-desc">Deduplicate lists, trim whitespace, remove empty rows, and sort entries in seconds.</p>
               </div>
             </div>
-            <a href="/remove-duplicate-lines/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/remove-duplicate-lines/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>
@@ -1364,6 +1418,8 @@
       <section id="business-tools" aria-labelledby="businessToolsTitle">
         <div class="section-header">
           <h2 id="businessToolsTitle">Business &amp; Document Tools</h2>
+          <span class="section-count">4 tools</span>
+          <p class="section-desc">Create invoices, quotations and receipts as print-ready PDFs.</p>
         </div>
         <div class="large-tool-grid">
           <!-- Quotation Maker -->
@@ -1373,11 +1429,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">quotation maker</h3>
+                <h3 class="tool-title">Quotation Maker</h3>
                 <p class="tool-desc">Generate professional price quotations with validity periods, discounts, and instant PDF download.</p>
               </div>
             </div>
-            <a href="/quotation-maker/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/quotation-maker/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- Invoice Generator -->
@@ -1387,11 +1443,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">invoice generator</h3>
+                <h3 class="tool-title">Invoice Generator</h3>
                 <p class="tool-desc">Create itemized business invoices with net payment terms, balance tracking, and PDF export.</p>
               </div>
             </div>
-            <a href="/invoice-generator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/invoice-generator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- Rent Receipt Generator -->
@@ -1401,11 +1457,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">rent receipt generator</h3>
+                <h3 class="tool-title">Rent Receipt Generator</h3>
                 <p class="tool-desc">Generate monthly house rent receipts with amount in words, signatures, and instant PDF download.</p>
               </div>
             </div>
-            <a href="/rent-receipt-generator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/rent-receipt-generator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- Payment Receipt Format -->
@@ -1415,11 +1471,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">payment receipt format</h3>
+                <h3 class="tool-title">Payment Receipt Format</h3>
                 <p class="tool-desc">Create receipts for token money, advances, and part payments with automatic balance tracking.</p>
               </div>
             </div>
-            <a href="/payment-receipt-format/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/payment-receipt-format/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>
@@ -1428,7 +1484,8 @@
       <section id="student-tools" aria-labelledby="studentToolsTitle">
         <div class="section-header">
           <h2 id="studentToolsTitle">Student Tools</h2>
-          <p class="section-subtitle">Fast, accurate GPA, CGPA, percentage, and attendance calculators with instant results.</p>
+          <span class="section-count">12 tools</span>
+          <p class="section-desc">Calculators and document makers for exams, grades and applications.</p>
         </div>
 
         <div class="large-tool-grid">
@@ -1439,11 +1496,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">gpa calculator</h3>
+                <h3 class="tool-title">GPA Calculator</h3>
                 <p class="tool-desc">Calculate semester GPA with custom credit hours and editable grade scales.</p>
               </div>
             </div>
-            <a href="/gpa-calculator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/gpa-calculator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 2. CGPA Calculator -->
@@ -1453,11 +1510,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">cgpa calculator</h3>
+                <h3 class="tool-title">CGPA Calculator</h3>
                 <p class="tool-desc">Calculate cumulative GPA across all semesters and plan target grades.</p>
               </div>
             </div>
-            <a href="/cgpa-calculator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/cgpa-calculator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 3. CGPA to Percentage -->
@@ -1467,11 +1524,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m4.93 4.93 14.14 14.14"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">cgpa to percentage</h3>
+                <h3 class="tool-title">CGPA to Percentage</h3>
                 <p class="tool-desc">Convert CGPA to percentage or percentage to CGPA with custom scale or multiplier.</p>
               </div>
             </div>
-            <a href="/cgpa-to-percentage/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/cgpa-to-percentage/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 4. Percentage Calculator -->
@@ -1481,11 +1538,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="5" x2="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg>
               </div>
               <div>
-                <h3 class="tool-title">percentage calculator</h3>
+                <h3 class="tool-title">Percentage Calculator</h3>
                 <p class="tool-desc">Calculate percentages, percentage change, fractions, and exam marks instantly.</p>
               </div>
             </div>
-            <a href="/percentage-calculator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/percentage-calculator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 5. Attendance Calculator -->
@@ -1495,11 +1552,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">attendance calculator</h3>
+                <h3 class="tool-title">Attendance Calculator</h3>
                 <p class="tool-desc">Track attendance percentage and calculate how many classes you must attend.</p>
               </div>
             </div>
-            <a href="/attendance-calculator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/attendance-calculator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 6. Pomodoro Timer -->
@@ -1509,11 +1566,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">pomodoro timer</h3>
+                <h3 class="tool-title">Pomodoro Timer</h3>
                 <p class="tool-desc">Custom focus sessions and breaks with accurate timestamp-based tracking.</p>
               </div>
             </div>
-            <a href="/pomodoro-timer/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/pomodoro-timer/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 7. Assignment Cover Page -->
@@ -1523,11 +1580,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">assignment cover page</h3>
+                <h3 class="tool-title">Assignment Cover Page</h3>
                 <p class="tool-desc">Design printable A4 title pages with custom styles, logos, and instant PDF download.</p>
               </div>
             </div>
-            <a href="/assignment-cover-page/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/assignment-cover-page/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 8. Cover Letter Generator -->
@@ -1537,11 +1594,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><line x1="7" y1="8" x2="17" y2="8"></line><line x1="7" y1="12" x2="17" y2="12"></line><line x1="7" y1="16" x2="13" y2="16"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">cover letter generator</h3>
+                <h3 class="tool-title">Cover Letter Generator</h3>
                 <p class="tool-desc">Create a clean, professional cover letter tailored to your role with live preview and instant PDF.</p>
               </div>
             </div>
-            <a href="/cover-letter-generator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/cover-letter-generator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 9. Text to Handwriting Converter -->
@@ -1551,11 +1608,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">text to handwriting converter</h3>
+                <h3 class="tool-title">Text to Handwriting Converter</h3>
                 <p class="tool-desc">Turn typed notes into realistic handwriting on lined notebook paper with custom fonts and PDF download.</p>
               </div>
             </div>
-            <a href="/text-to-handwriting-converter/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/text-to-handwriting-converter/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 10. Average Calculator -->
@@ -1565,11 +1622,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">average calculator</h3>
+                <h3 class="tool-title">Average Calculator</h3>
                 <p class="tool-desc">Calculate mean, median, mode, sum, and range across sets of numbers instantly.</p>
               </div>
             </div>
-            <a href="/average-calculator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/average-calculator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 11. Weighted Grade Calculator -->
@@ -1579,11 +1636,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect><path d="m9 14 2 2 4-4"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">weighted grade calculator</h3>
+                <h3 class="tool-title">Weighted Grade Calculator</h3>
                 <p class="tool-desc">Calculate course grades with weighted categories, points breakdowns, and editable letter scales.</p>
               </div>
             </div>
-            <a href="/weighted-grade-calculator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/weighted-grade-calculator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 12. Final Grade Calculator -->
@@ -1593,11 +1650,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">final grade calculator</h3>
+                <h3 class="tool-title">Final Grade Calculator</h3>
                 <p class="tool-desc">Find what score you need on your final exam to pass or reach your target class grade.</p>
               </div>
             </div>
-            <a href="/final-grade-calculator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/final-grade-calculator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>
@@ -1606,6 +1663,8 @@
       <section id="property-tools" aria-labelledby="propertyToolsTitle">
         <div class="section-header">
           <h2 id="propertyToolsTitle">Property &amp; Financial Calculators</h2>
+          <span class="section-count">5 tools</span>
+          <p class="section-desc">Plan loans, installments, plots and building costs.</p>
         </div>
         <div class="large-tool-grid">
 
@@ -1616,11 +1675,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
               </div>
               <div>
-                <h3 class="tool-title">house construction cost calculator</h3>
+                <h3 class="tool-title">House Construction Cost Calculator</h3>
                 <p class="tool-desc">Estimate total building costs, grey structure, finishing, and buffer contingencies.</p>
               </div>
             </div>
-            <a href="/house-construction-cost-calculator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/house-construction-cost-calculator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 4. Installment Calculator -->
@@ -1630,11 +1689,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">installment calculator</h3>
+                <h3 class="tool-title">Installment Calculator</h3>
                 <p class="tool-desc">Calculate periodic repayments, down payments, and full 360-period loan schedules.</p>
               </div>
             </div>
-            <a href="/installment-calculator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/installment-calculator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 5. Plot Price Calculator -->
@@ -1644,11 +1703,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg>
               </div>
               <div>
-                <h3 class="tool-title">plot price calculator</h3>
+                <h3 class="tool-title">Plot Price Calculator</h3>
                 <p class="tool-desc">Calculate total plot costs, development fees, and convert across marla, kanal & sq ft.</p>
               </div>
             </div>
-            <a href="/plot-price-calculator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/plot-price-calculator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 6. Loan Calculator -->
@@ -1658,11 +1717,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">loan calculator</h3>
+                <h3 class="tool-title">Loan Calculator</h3>
                 <p class="tool-desc">Calculate monthly loan payments, total payable, interest costs, and full amortization schedules.</p>
               </div>
             </div>
-            <a href="/loan-calculator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/loan-calculator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
 
           <!-- 7. Discount Calculator -->
@@ -1672,11 +1731,11 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="2"></circle><circle cx="15" cy="15" r="2"></circle><line x1="16" y1="8" x2="8" y2="16"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg>
               </div>
               <div>
-                <h3 class="tool-title">discount calculator</h3>
+                <h3 class="tool-title">Discount Calculator</h3>
                 <p class="tool-desc">Find sale prices, percentage discounts, reverse original prices, and post-discount sales tax.</p>
               </div>
             </div>
-            <a href="/discount-calculator/" class="btn btn-primary btn-block">Open Tool</a>
+            <a href="/discount-calculator/" class="tool-open-link">Open tool <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>
@@ -1750,14 +1809,63 @@
 
   <!-- Site Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; 2026 FileShrink. Free online tools, file compressors &amp; utilities.</p>
-      <ul class="footer-links">
-        <li><a href="/about/">About</a></li>
-        <li><a href="/contact/">Contact</a></li>
-        <li><a href="/privacy-policy/">Privacy Policy</a></li>
-        <li><a href="/terms/">Terms of Service</a></li>
-      </ul>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand-logo" aria-label="FileShrink Home">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"></path>
+          <path d="M12 12v9"></path>
+          <path d="m8 17 4 4 4-4"></path>
+        </svg>
+          <span>FileShrink</span>
+        </a>
+        <p>Free tools to compress, convert and create files. Everything runs in your browser, so your files never leave your device.</p>
+      </div>
+      <nav class="footer-col" aria-label="Image Tools">
+        <p class="footer-heading">Image Tools</p>
+        <ul>
+          <li><a href="/compress-image-to-50kb/">Compress Image to 50KB</a></li>
+          <li><a href="/compress-image-to-100kb/">Compress Image to 100KB</a></li>
+          <li><a href="/reduce-image-size-in-kb/">Reduce Image Size in KB</a></li>
+          <li><a href="/signature-resizer/">Signature Resizer</a></li>
+          <li><a href="/passport-photo-size-in-pixels/">Passport Photo Size</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="PDF Tools">
+        <p class="footer-heading">PDF Tools</p>
+        <ul>
+          <li><a href="/compress-pdf-to-200kb/">Compress PDF to 200KB</a></li>
+          <li><a href="/merge-pdf-files/">Merge PDF Files</a></li>
+          <li><a href="/split-pdf/">Split PDF</a></li>
+          <li><a href="/pdf-to-jpg-converter/">PDF to JPG</a></li>
+          <li><a href="/images-to-pdf/">Images to PDF</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Student &amp; Business">
+        <p class="footer-heading">Student &amp; Business</p>
+        <ul>
+          <li><a href="/gpa-calculator/">GPA Calculator</a></li>
+          <li><a href="/cgpa-calculator/">CGPA Calculator</a></li>
+          <li><a href="/percentage-calculator/">Percentage Calculator</a></li>
+          <li><a href="/invoice-generator/">Invoice Generator</a></li>
+          <li><a href="/loan-calculator/">Loan Calculator</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Company">
+        <p class="footer-heading">Company</p>
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms of Service</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 FileShrink. All rights reserved.</p>
+        <p>No signup. No watermarks. Your files stay on your device.</p>
+      </div>
     </div>
   </footer>
 

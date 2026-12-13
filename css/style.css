@@ -1056,7 +1056,7 @@ a:hover, a:focus-visible {
 }
 
 /* Mobile Responsive Header & Accordion Menu */
-@media (max-width: 860px) {
+@media (max-width: 1099px) {
   .header-inner {
     height: auto;
     min-height: 56px;
@@ -1127,8 +1127,8 @@ a:hover, a:focus-visible {
     border-radius: 0 0 var(--radius-sm) var(--radius-sm);
     margin-top: -5px;
     margin-bottom: 6px;
-    max-height: 320px;
-    overflow-y: auto;
+    max-height: none;
+    overflow: visible;
     background-color: var(--bg-primary);
   }
 
@@ -1713,3 +1713,38 @@ a:hover, a:focus-visible {
   display: block; flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis;
 }
 .breadcrumbs li:last-child::before, .calc-breadcrumbs li:last-child::before, .breadcrumb-item:last-child::before { margin-right: 6px; }
+
+/* =========================================================
+   Layout v2 — wider page, cleaner header, full footer
+   ========================================================= */
+:root { --max-width: 1200px; --container-pad: 20px; }
+/* Tool and info pages keep a comfortable reading width */
+main:not(.home-main) > .container { max-width: 1040px; }
+
+/* Header */
+.header-inner { gap: 2rem; }
+@media (min-width: 1100px) { .header-inner { height: 64px; } }
+.brand-logo { flex-shrink: 0; }
+@media (min-width: 1100px) {
+  .nav-links { gap: 2px; }
+  .nav-link { font-size: 0.875rem; padding: 8px 10px; border-radius: 8px; }
+  .nav-link:hover { background-color: var(--bg-subtle); color: var(--text-main); text-decoration: none; }
+}
+
+/* Footer */
+.site-footer { margin-top: 1.5rem; padding: 3rem 0 0 0; text-align: left; }
+.footer-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem 1.5rem; }
+.footer-brand { grid-column: 1 / -1; }
+@media (min-width: 1000px) { .footer-brand { grid-column: auto; } }
+@media (min-width: 1000px) { .footer-grid { grid-template-columns: 1.6fr repeat(4, 1fr); gap: 2.5rem; } }
+.footer-brand p { color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; margin: 0.85rem 0 0 0; max-width: 320px; }
+.footer-heading { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-main); margin: 0 0 0.9rem 0; }
+.footer-col ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
+.footer-col a { color: var(--text-muted); font-size: 0.9rem; text-decoration: none; }
+.footer-col a:hover { color: var(--primary); }
+.footer-bottom { border-top: 1px solid var(--border-color); margin-top: 2.5rem; padding: 1.1rem 0; }
+.footer-bottom-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; font-size: 0.82rem; color: var(--text-light); }
+.footer-bottom-inner p { margin: 0; }
+
+/* Homepage search spacing */
+.home-main .tool-search-box { margin: 1.75rem auto 2rem auto; }
