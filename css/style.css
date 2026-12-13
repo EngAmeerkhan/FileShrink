@@ -1669,3 +1669,20 @@ a:hover, a:focus-visible {
   width: 100%;
 }
 
+
+/* Tool page illustration */
+.tool-figure { margin: 0.5rem auto 1.25rem auto; max-width: 640px; }
+.tool-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid var(--border-color); }
+
+/* Breadcrumb + step-flow variants used by editor and advanced PDF pages */
+.breadcrumb-nav { margin: 0.75rem 0 1rem 0; font-size: 0.875rem; color: var(--text-light); }
+.breadcrumb-list { display: flex; flex-wrap: wrap; align-items: center; list-style: none; padding: 0; margin: 0; gap: 6px; }
+.breadcrumb-item { display: inline-flex; align-items: center; gap: 6px; }
+.breadcrumb-item + .breadcrumb-item::before { content: "/"; color: var(--text-light); font-size: 0.75rem; }
+.breadcrumb-item a { color: var(--text-muted); text-decoration: none; }
+.breadcrumb-item a:hover { color: var(--primary); }
+.breadcrumb-item.active, .breadcrumb-item[aria-current="page"] { color: var(--text-main); font-weight: 500; }
+
+.steps-flow { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); }
+.steps-flow .step-connector { flex: 1; height: 2px; min-width: 12px; background-color: var(--border-color); border-radius: 2px; }
+.steps-flow .step-item { flex-shrink: 0; }

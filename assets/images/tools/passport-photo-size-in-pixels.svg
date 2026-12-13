@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t">
+  <title id="t">Passport photo size in pixels: a selfie cropped to a 35×45 mm passport photo</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eff6ff"/><stop offset="1" stop-color="#f8fafc"/></linearGradient>
+    <linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="0.5" stop-color="#ec4899"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+    <filter id="bl"><feGaussianBlur stdDeviation="6"/></filter>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1120" cy="70" r="160" fill="#2563eb" opacity="0.05"/><circle cx="80" cy="600" r="120" fill="#2563eb" opacity="0.05"/>
+  <g transform="translate(70 62)"><rect width="56" height="56" rx="14" fill="#2563eb"/>
+    <g transform="scale(1.75)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19.5A8.5 8.5 0 0 1 20.5 12h1.8a5 5 0 0 1 2.7 9.2"/><path d="M16 16v10"/><path d="m12 22 4 4 4-4"/></g>
+    <text x="74" y="40" font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a">FileShrink</text></g>
+  <g font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif">
+    <text x="70" y="236" font-size="58" font-weight="800" fill="#0f172a">Passport Photo</text>
+    <text x="70" y="306" font-size="58" font-weight="800" fill="#2563eb">Size in Pixels</text>
+    <text x="70" y="372" font-size="26" fill="#475569">35×45 mm, 2×2 inch or custom sizes</text>
+    <g font-size="21" font-weight="700" fill="#16a34a"><rect x="70" y="430" width="74" height="46" rx="23" fill="#dcfce7"/><text x="107" y="460" text-anchor="middle">Free</text><rect x="158.0" y="430" width="136" height="46" rx="23" fill="#dcfce7"/><text x="226" y="460" text-anchor="middle">No signup</text><rect x="308.5" y="430" width="136" height="46" rx="23" fill="#dcfce7"/><text x="377" y="460" text-anchor="middle">No upload</text></g>
+    <text x="70" y="548" font-size="21" fill="#64748b">fileshrink · works on any phone or computer</text>
+  </g>
+  <g font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif"><g filter="url(#sh)"><rect x="640" y="140" width="230" height="280" rx="18" fill="#fff" stroke="#e2e8f0" stroke-width="1"/></g><rect x="660" y="160" width="190" height="200" rx="10" fill="#dbeafe"/><path d="M660 360 L713.2 244.0 L755.0 304.0 L785.4 264.0 L850 360 Z" fill="#60a5fa"/><circle cx="755" cy="255.5" r="22.400000000000002" fill="#475569"/><path d="M706.0 332.5 Q706.0 283.5 755 283.5 Q804.0 283.5 804.0 332.5 Z" fill="#475569"/><text x="660" y="398" font-size="19" font-weight="700" fill="#0f172a" text-anchor="start">selfie.jpg</text><line x1="888" y1="280" x2="948" y2="280" stroke="#2563eb" stroke-width="6" stroke-linecap="round" marker-end="url(#ah)"/><g filter="url(#sh)"><rect x="975" y="160" width="165" height="240" rx="18" fill="#fff" stroke="#bbf7d0" stroke-width="2"/></g><rect x="995" y="178" width="125" height="160" rx="4" fill="#f8fafc" stroke="#cbd5e1"/><circle cx="1057" cy="252.6" r="14.08" fill="#475569"/><path d="M1026.2 301.0 Q1026.2 270.2 1057 270.2 Q1087.8 270.2 1087.8 301.0 Z" fill="#475569"/><text x="1057" y="372" font-size="20" font-weight="800" fill="#16a34a" text-anchor="middle">35×45 mm ✓</text><text x="1057" y="392" font-size="15" font-weight="600" fill="#475569" text-anchor="middle">or 2×2 inch</text></g>
+</svg>

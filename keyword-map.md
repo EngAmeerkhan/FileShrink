@@ -9,14 +9,14 @@
 | `/attendance-calculator/` | **attendance calculator** | Attendance Calculator - Free Online | FileShrink | Attendance Calculator | 48 | 152 | Yes | Yes | Yes | Yes |
 | `/cgpa-calculator/` | **cgpa calculator** | CGPA Calculator - Free Online | FileShrink | CGPA Calculator | 42 | 148 | Yes | Yes | Yes | Yes |
 | `/cgpa-to-percentage/` | **cgpa to percentage** | CGPA to Percentage - Free Online | FileShrink | CGPA to Percentage | 45 | 150 | Yes | Yes | Yes | Yes |
-| `/cnic-front-and-back-in-one-page/` | **cnic front and back in one page** | CNIC Front and Back in One Page - Free Online | FileShrink | CNIC Front and Back in One Page | 58 | 155 | Yes | Yes | Yes | Yes |
-| `/compress-image-to-100kb/` | **compress image to 100kb** | Compress Image to 100KB - Free Online | FileShrink | Compress Image to 100KB | 50 | 145 | Yes | Yes | Yes | Yes |
-| `/compress-image-to-150kb/` | **compress image to 150kb** | Compress Image to 150KB - Free Online | FileShrink | Compress Image to 150KB | 50 | 148 | Yes | Yes | Yes | Yes |
-| `/compress-image-to-200kb/` | **compress image to 200kb** | Compress Image to 200KB - Free Online | FileShrink | Compress Image to 200KB | 50 | 149 | Yes | Yes | Yes | Yes |
-| `/compress-image-to-20kb/` | **compress image to 20kb** | Compress Image to 20KB - Free Online | FileShrink | Compress Image to 20KB | 49 | 144 | Yes | Yes | Yes | Yes |
-| `/compress-image-to-30kb/` | **compress image to 30kb** | Compress Image to 30KB - Free Online | FileShrink | Compress Image to 30KB | 49 | 150 | Yes | Yes | Yes | Yes |
-| `/compress-image-to-500kb/` | **compress image to 500kb** | Compress Image to 500KB - Free Online | FileShrink | Compress Image to 500KB | 50 | 151 | Yes | Yes | Yes | Yes |
-| `/compress-image-to-50kb/` | **compress image to 50kb** | Compress Image to 50KB - Free Online | FileShrink | Compress Image to 50KB | 49 | 141 | Yes | Yes | Yes | Yes |
+| `/cnic-front-and-back-in-one-page/` | **cnic front and back in one page** | CNIC Front and Back in One Page (A4) - Free \| FileShrink | FileShrink | 56 | 58 | 155 | Yes | Yes | Yes | Yes |
+| `/compress-image-to-100kb/` | **compress image to 100kb** | Compress Image to 100KB - Free Online \| FileShrink | FileShrink | 50 | 50 | 145 | Yes | Yes | Yes | Yes |
+| `/compress-image-to-150kb/` | **compress image to 150kb** | Compress Image to 150KB - Free Online \| FileShrink | FileShrink | 50 | 50 | 148 | Yes | Yes | Yes | Yes |
+| `/compress-image-to-200kb/` | **compress image to 200kb** | Compress Image to 200KB - Free Online \| FileShrink | FileShrink | 50 | 50 | 149 | Yes | Yes | Yes | Yes |
+| `/compress-image-to-20kb/` | **compress image to 20kb** | Compress Image to 20KB - Free Online \| FileShrink | FileShrink | 49 | 49 | 144 | Yes | Yes | Yes | Yes |
+| `/compress-image-to-30kb/` | **compress image to 30kb** | Compress Image to 30KB - Free Online \| FileShrink | FileShrink | 49 | 49 | 150 | Yes | Yes | Yes | Yes |
+| `/compress-image-to-500kb/` | **compress image to 500kb** | Compress Image to 500KB - Free Online \| FileShrink | FileShrink | 50 | 50 | 151 | Yes | Yes | Yes | Yes |
+| `/compress-image-to-50kb/` | **compress image to 50kb** | Compress Image to 50KB - Free Online \| FileShrink | FileShrink | 49 | 49 | 141 | Yes | Yes | Yes | Yes |
 | `/compress-pdf-to-100kb/` | **compress pdf to 100kb** | Compress PDF to 100KB - Free Online | FileShrink | Compress PDF to 100KB | 48 | 145 | Yes | Yes | Yes | Yes |
 | `/compress-pdf-to-1mb/` | **compress pdf to 1mb** | Compress PDF to 1MB - Free Online | FileShrink | Compress PDF to 1MB | 46 | 142 | Yes | Yes | Yes | Yes |
 | `/compress-pdf-to-200kb/` | **compress pdf to 200kb** | Compress PDF to 200KB - Free Online | FileShrink | Compress PDF to 200KB | 48 | 144 | Yes | Yes | Yes | Yes |
@@ -33,7 +33,7 @@
 | `/installment-calculator/` | **installment calculator** | Installment Calculator - Free Online | FileShrink | Installment Calculator | 49 | 146 | Yes | Yes | Yes | Yes |
 | `/jpeg-to-png/` | **jpeg to png** | JPEG to PNG - Free Online | FileShrink | JPEG to PNG | 38 | 146 | Yes | Yes | Yes | Yes |
 | `/merge-pdf-files/` | **merge pdf files** | Merge PDF Files - Free Online | FileShrink | Merge PDF Files | 42 | 150 | Yes | Yes | Yes | Yes |
-| `/passport-photo-size-in-pixels/` | **passport photo size in pixels** | Passport Photo Size in Pixels - Free Online | FileShrink | Passport Photo Size in Pixels | 56 | 145 | Yes | Yes | Yes | Yes |
+| `/passport-photo-size-in-pixels/` | **passport photo size in pixels** | Passport Photo Size in Pixels (35x45mm) - Free \| FileShrink | FileShrink | 59 | 56 | 145 | Yes | Yes | Yes | Yes |
 | `/payment-receipt-format/` | **payment receipt format** | Payment Receipt Format - Free Online | FileShrink | Payment Receipt Format | 49 | 155 | Yes | Yes | Yes | Yes |
 | `/pdf-to-jpg-converter/` | **pdf to jpg converter** | PDF to JPG Converter - Free Online | FileShrink | PDF to JPG Converter | 47 | 149 | Yes | Yes | Yes | Yes |
 | `/pdf-to-png/` | **pdf to png** | PDF to PNG - Free Online | FileShrink | PDF to PNG | 37 | 151 | Yes | Yes | Yes | Yes |
@@ -42,22 +42,22 @@
 | `/png-to-jpg-converter/` | **png to jpg converter** | PNG to JPG Converter - Free Online | FileShrink | PNG to JPG Converter | 47 | 154 | Yes | Yes | Yes | Yes |
 | `/pomodoro-timer/` | **pomodoro timer** | Pomodoro Timer - Free Online | FileShrink | Pomodoro Timer | 41 | 158 | Yes | Yes | Yes | Yes |
 | `/privacy-policy/` | **privacy policy** | Privacy Policy - FileShrink | Privacy Policy | 27 | 148 | Yes | Yes | Yes | Yes |
-| `/reduce-image-size-in-kb/` | **reduce image size in kb** | Reduce Image Size in KB - Free Online | FileShrink | Reduce Image Size in KB | 50 | 155 | Yes | Yes | Yes | Yes |
+| `/reduce-image-size-in-kb/` | **reduce image size in kb** | Reduce Image Size in KB (5 to 10000 KB) - Free \| FileShrink | FileShrink | 59 | 50 | 155 | Yes | Yes | Yes | Yes |
 | `/remove-pages-from-pdf/` | **remove pages from pdf** | Remove Pages from PDF - Free Online | FileShrink | Remove Pages from PDF | 48 | 148 | Yes | Yes | Yes | Yes |
 | `/rent-receipt-generator/` | **rent receipt generator** | Rent Receipt Generator - Free Online | FileShrink | Rent Receipt Generator | 49 | 154 | Yes | Yes | Yes | Yes |
-| `/signature-resizer/` | **signature resizer** | Signature Resizer - Free Online | FileShrink | Signature Resizer | 44 | 144 | Yes | Yes | Yes | Yes |
+| `/signature-resizer/` | **signature resizer** | Signature Resizer 140x60 & 200x80 - Free Online \| FileShrink | FileShrink | 60 | 44 | 144 | Yes | Yes | Yes | Yes |
 | `/split-pdf/` | **split pdf** | Split PDF - Free Online | FileShrink | Split PDF | 36 | 145 | Yes | Yes | Yes | Yes |
 | `/terms/` | **terms of service** | Terms of Service - FileShrink | Terms of Service | 29 | 48 | Yes | Yes | Yes | Yes |
 | `/webp-to-jpg/` | **webp to jpg** | WebP to JPG - Free Online | FileShrink | WebP to JPG | 38 | 149 | Yes | Yes | Yes | Yes |
 | `/webp-to-png/` | **webp to png** | WebP to PNG - Free Online | FileShrink | WebP to PNG | 38 | 141 | Yes | Yes | Yes | Yes |
 | `/text-to-handwriting-converter/` | **text to handwriting converter** (Secondaries: convert text to handwriting, text to handwriting, handwriting generator, assignment handwriting generator) | Text to Handwriting Converter - Free Online \| FileShrink | Text to Handwriting Converter | 57 | 154 | Yes | Yes | Yes | Yes |
-| `/youtube-thumbnail-size/` | **youtube thumbnail size** (Secondary: youtube thumbnail maker) | YouTube Thumbnail Size - Free Online \| FileShrink | YouTube Thumbnail Size | 49 | 145 | Yes | Yes | Yes | Yes |
-| `/instagram-profile-picture-size/` | **instagram profile picture size** (Secondary: instagram post size) | Instagram Profile Picture Size - Free \| FileShrink | Instagram Profile Picture Size | 49 | 142 | Yes | Yes | Yes | Yes |
-| `/whatsapp-dp-size/` | **whatsapp dp size** (Secondaries: whatsapp status size, whatsapp dp maker) | WhatsApp DP Size - Free Online \| FileShrink | WhatsApp DP Size | 42 | 141 | Yes | Yes | Yes | Yes |
-| `/make-photo-square/` | **make photo square** (Secondaries: (*) make picture square, (*) square crop image) | Make Photo Square - Free Online \| FileShrink | Make Photo Square | 43 | 140 | Yes | Yes | Yes | Yes |
-| `/add-white-border-to-photo/` | **add white border to photo** (Secondaries: (*) add border to photo, (*) white frame for photo) | Add White Border to Photo - Free Online \| FileShrink | Add White Border to Photo | 51 | 140 | Yes | Yes | Yes | Yes |
-| `/black-and-white-photo-converter/` | **black and white photo converter** (Secondaries: (*) convert photo to black and white, (*) grayscale image online) | Black and White Photo Converter - Free \| FileShrink | Black and White Photo Converter | 50 | 143 | Yes | Yes | Yes | Yes |
-| `/blur-image-online/` | **blur image online** (Secondaries: (*) blur photo, (*) blur face in photo) | Blur Image Online - Free Privacy Tool \| FileShrink | Blur Image Online | 49 | 141 | Yes | Yes | Yes | Yes |
+| `/youtube-thumbnail-size/` | **youtube thumbnail size** (Secondary: youtube thumbnail maker) | YouTube Thumbnail Size 16:9 Maker - Free \| FileShrink | YouTube Thumbnail Size | 53 | 145 | Yes | Yes | Yes | Yes |
+| `/instagram-profile-picture-size/` | **instagram profile picture size** (Secondary: instagram post size) | Instagram Profile Picture Size (1:1) - Free \| FileShrink | Instagram Profile Picture Size | 56 | 142 | Yes | Yes | Yes | Yes |
+| `/whatsapp-dp-size/` | **whatsapp dp size** (Secondaries: whatsapp status size, whatsapp dp maker) | WhatsApp DP Size (1:1, No Crop) - Free Online \| FileShrink | WhatsApp DP Size | 58 | 141 | Yes | Yes | Yes | Yes |
+| `/make-photo-square/` | **make photo square** (Secondaries: (*) make picture square, (*) square crop image) | Make Photo Square (1:1) Without Cropping - Free \| FileShrink | Make Photo Square | 60 | 140 | Yes | Yes | Yes | Yes |
+| `/add-white-border-to-photo/` | **add white border to photo** (Secondaries: (*) add border to photo, (*) white frame for photo) | Add White Border to Photo in 3 Steps - Free \| FileShrink | Add White Border to Photo | 56 | 140 | Yes | Yes | Yes | Yes |
+| `/black-and-white-photo-converter/` | **black and white photo converter** (Secondaries: (*) convert photo to black and white, (*) grayscale image online) | Black and White Photo Converter (3 Steps) Free \| FileShrink | Black and White Photo Converter | 59 | 143 | Yes | Yes | Yes | Yes |
+| `/blur-image-online/` | **blur image online** (Secondaries: (*) blur photo, (*) blur face in photo) | Blur Image Online - Free & 100% Private \| FileShrink | Blur Image Online | 52 | 141 | Yes | Yes | Yes | Yes |
 | `/pdf-to-text/` | **pdf to text** (Secondary: extract text from pdf) | PDF to Text - Free Online \| FileShrink | PDF to Text | 38 | 154 | Yes | Yes | Yes | Yes |
 | `/rotate-pdf/` | **rotate pdf** (Secondary: rotate pdf pages) | Rotate PDF - Free Online \| FileShrink | Rotate PDF | 36 | 150 | Yes | Yes | Yes | Yes |
 | `/reorder-pdf-pages/` | **reorder pdf pages** (Secondaries: rearrange pdf pages, (*) organize pdf pages) | Reorder PDF Pages - Free Online \| FileShrink | Reorder PDF Pages | 43 | 149 | Yes | Yes | Yes | Yes |

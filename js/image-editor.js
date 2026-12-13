@@ -22,7 +22,7 @@
       minWidth: 640,
       outputSuffix: 'youtube',
       label: 'YouTube Thumbnail (1280 × 720 px, 16:9)',
-      guidanceNote: 'Recommended size: 1280 × 720 px (16:9 aspect ratio, minimum width 640 px)'
+      guidanceNote: 'Output: 1280 × 720 px (16:9). YouTube needs a 16:9 image at least 640 px wide.'
     },
     instagram: {
       /* verify against the platform's current guidance */
