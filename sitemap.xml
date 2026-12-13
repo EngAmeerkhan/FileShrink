@@ -441,27 +441,33 @@
   <!-- Required Information Pages -->
   <url>
     <loc>https://fileshrink.vercel.app/about/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://fileshrink.vercel.app/contact/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://fileshrink.vercel.app/privacy-policy/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://fileshrink.vercel.app/terms/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://fileshrink.vercel.app/disclaimer/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
 

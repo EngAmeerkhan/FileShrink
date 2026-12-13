@@ -1748,3 +1748,28 @@ main:not(.home-main) > .container { max-width: 1040px; }
 
 /* Homepage search spacing */
 .home-main .tool-search-box { margin: 1.75rem auto 2rem auto; }
+
+/* Info pages: readable typography */
+.info-page { padding: 2rem 2rem 1.75rem; }
+@media (max-width: 599px) { .info-page { padding: 1.5rem 1.15rem; } }
+.info-page h2 { font-size: 1.25rem; margin: 1.9rem 0 0.6rem 0; }
+.info-page h2:first-of-type { margin-top: 1.4rem; }
+.info-page p, .info-page li { color: var(--text-muted); line-height: 1.75; font-size: 1rem; }
+.info-page p { margin: 0 0 0.9rem 0; }
+.info-page ul { margin: 0 0 1rem 1.25rem; display: grid; gap: 0.4rem; }
+.info-page a { font-weight: 500; }
+.info-lead { font-size: 1.1rem !important; color: var(--text-main) !important; }
+.info-meta { font-size: 0.85rem !important; color: var(--text-light) !important; margin-bottom: 0.5rem !important; }
+.info-note { background-color: var(--warning-bg); border: 1px solid var(--warning-border); border-radius: var(--radius-md); padding: 0.9rem 1rem; color: var(--text-main) !important; }
+.form-hint { color: var(--danger, #dc2626) !important; font-size: 0.9rem; margin: 0; }
+.cookie-text a { font-weight: 600; white-space: nowrap; }
+
+/* Homepage: About & trust links */
+.home-trust p.home-trust-intro { color: var(--text-muted); line-height: 1.7; max-width: 760px; margin: 0 0 1.25rem 0; }
+.trust-links { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 640px) { .trust-links { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .trust-links { grid-template-columns: repeat(5, 1fr); } }
+.trust-link { display: flex; flex-direction: column; gap: 4px; padding: 1rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background-color: var(--bg-primary); text-decoration: none; transition: border-color 0.15s ease, transform 0.15s ease; }
+.trust-link:hover { border-color: var(--primary); transform: translateY(-2px); text-decoration: none; }
+.trust-link strong { color: var(--text-main); font-size: 0.98rem; }
+.trust-link span { color: var(--text-muted); font-size: 0.85rem; line-height: 1.45; }

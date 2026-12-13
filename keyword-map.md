@@ -24,6 +24,7 @@
 | `/compress-pdf-to-500kb/` | **compress pdf to 500kb** | Compress PDF to 500KB - Free Online \| FileShrink | FileShrink | 48 | 48 | 143 | Yes | Yes | Yes | Yes |
 | `/contact/` | **contact us** | Contact Us - FileShrink | Contact Us | 23 | 147 | Yes | Yes | Yes | Yes |
 | `/cover-letter-generator/` | **cover letter generator** | Cover Letter Generator in 3 Steps - Free \| FileShrink | FileShrink | 53 | 49 | 145 | Yes | Yes | Yes | Yes |
+| `/disclaimer/` | **disclaimer** | Disclaimer - How to Use FileShrink Results Wisely | Disclaimer | 49 | 153 | Yes | Yes | Yes | No |
 | `/extract-pages-from-pdf/` | **extract pages from pdf** | Extract Pages from PDF in 3 Steps - Free \| FileShrink | FileShrink | 53 | 49 | 153 | Yes | Yes | Yes | Yes |
 | `/gpa-calculator/` | **gpa calculator** | GPA Calculator (4.0 Scale, Editable) - Free \| FileShrink | FileShrink | 56 | 41 | 152 | Yes | Yes | Yes | Yes |
 | `/heic-to-jpg/` | **heic to jpg** | HEIC to JPG in 3 Steps - Free Online \| FileShrink | FileShrink | 49 | 38 | 146 | Yes | Yes | Yes | Yes |
