@@ -5,10 +5,10 @@
 | `/` (homepage) | **compress image and pdf** (secondary: free online tools, reduce file size, compress image to kb, compress pdf to kb) | Compress Image and PDF to KB - 70+ Free Tools \| FileShrink | Compress Image and PDF to Exact KB, Free | 58 | 151 | n/a (homepage) | Yes | Yes | Yes |
 | `/about/` | **about fileshrink** | About Us - Free File Compression | FileShrink | About FileShrink | 45 | 141 | Yes | No | Yes | Yes |
 | `/add-page-numbers-to-pdf/` | **add page numbers to pdf** | Add Page Numbers to PDF (Page 1 of N) - Free \| FileShrink | FileShrink | 57 | 50 | 155 | Yes | Yes | Yes | Yes |
-| `/assignment-cover-page/` | **assignment cover page** | Assignment Cover Page - Free Online | FileShrink | Assignment Cover Page | 48 | 143 | Yes | Yes | Yes | Yes |
-| `/attendance-calculator/` | **attendance calculator** | Attendance Calculator - Free Online | FileShrink | Attendance Calculator | 48 | 152 | Yes | Yes | Yes | Yes |
-| `/cgpa-calculator/` | **cgpa calculator** | CGPA Calculator - Free Online | FileShrink | CGPA Calculator | 42 | 148 | Yes | Yes | Yes | Yes |
-| `/cgpa-to-percentage/` | **cgpa to percentage** | CGPA to Percentage - Free Online | FileShrink | CGPA to Percentage | 45 | 150 | Yes | Yes | Yes | Yes |
+| `/assignment-cover-page/` | **assignment cover page** | Assignment Cover Page Maker (A4 PDF) - Free \| FileShrink | FileShrink | 56 | 48 | 143 | Yes | Yes | Yes | Yes |
+| `/attendance-calculator/` | **attendance calculator** | Attendance Calculator (75% or Any Rule) Free \| FileShrink | FileShrink | 57 | 48 | 152 | Yes | Yes | Yes | Yes |
+| `/cgpa-calculator/` | **cgpa calculator** | CGPA Calculator for 4.0 and 10.0 Scales - Free \| FileShrink | FileShrink | 59 | 42 | 148 | Yes | Yes | Yes | Yes |
+| `/cgpa-to-percentage/` | **cgpa to percentage** | CGPA to Percentage (4, 5 or 10 Scale) - Free \| FileShrink | FileShrink | 57 | 45 | 150 | Yes | Yes | Yes | Yes |
 | `/cnic-front-and-back-in-one-page/` | **cnic front and back in one page** | CNIC Front and Back in One Page (A4) - Free \| FileShrink | FileShrink | 56 | 58 | 155 | Yes | Yes | Yes | Yes |
 | `/compress-image-to-100kb/` | **compress image to 100kb** | Compress Image to 100KB - Free Online \| FileShrink | FileShrink | 50 | 50 | 145 | Yes | Yes | Yes | Yes |
 | `/compress-image-to-150kb/` | **compress image to 150kb** | Compress Image to 150KB - Free Online \| FileShrink | FileShrink | 50 | 50 | 148 | Yes | Yes | Yes | Yes |
@@ -23,9 +23,9 @@
 | `/compress-pdf-to-2mb/` | **compress pdf to 2mb** | Compress PDF to 2MB - Free Online \| FileShrink | FileShrink | 46 | 46 | 151 | Yes | Yes | Yes | Yes |
 | `/compress-pdf-to-500kb/` | **compress pdf to 500kb** | Compress PDF to 500KB - Free Online \| FileShrink | FileShrink | 48 | 48 | 143 | Yes | Yes | Yes | Yes |
 | `/contact/` | **contact us** | Contact Us - FileShrink | Contact Us | 23 | 147 | Yes | Yes | Yes | Yes |
-| `/cover-letter-generator/` | **cover letter generator** | Cover Letter Generator - Free Online | FileShrink | Cover Letter Generator | 49 | 145 | Yes | Yes | Yes | Yes |
+| `/cover-letter-generator/` | **cover letter generator** | Cover Letter Generator in 3 Steps - Free \| FileShrink | FileShrink | 53 | 49 | 145 | Yes | Yes | Yes | Yes |
 | `/extract-pages-from-pdf/` | **extract pages from pdf** | Extract Pages from PDF in 3 Steps - Free \| FileShrink | FileShrink | 53 | 49 | 153 | Yes | Yes | Yes | Yes |
-| `/gpa-calculator/` | **gpa calculator** | GPA Calculator - Free Online | FileShrink | GPA Calculator | 41 | 152 | Yes | Yes | Yes | Yes |
+| `/gpa-calculator/` | **gpa calculator** | GPA Calculator (4.0 Scale, Editable) - Free \| FileShrink | FileShrink | 56 | 41 | 152 | Yes | Yes | Yes | Yes |
 | `/heic-to-jpg/` | **heic to jpg** | HEIC to JPG in 3 Steps - Free Online \| FileShrink | FileShrink | 49 | 38 | 146 | Yes | Yes | Yes | Yes |
 | `/house-construction-cost-calculator/` | **house construction cost calculator** | House Construction Cost Calculator - Free | FileShrink | House Construction Cost Calculator | 54 | 145 | Yes | Yes | Yes | Yes |
 | `/images-to-pdf/` | **images to pdf** | Images to PDF - A4 or Fit to Photo, Free \| FileShrink | FileShrink | 53 | 40 | 152 | Yes | Yes | Yes | Yes |
@@ -37,10 +37,10 @@
 | `/payment-receipt-format/` | **payment receipt format** | Payment Receipt Format - Free Online | FileShrink | Payment Receipt Format | 49 | 155 | Yes | Yes | Yes | Yes |
 | `/pdf-to-jpg-converter/` | **pdf to jpg converter** | PDF to JPG Converter - All Pages in 1 ZIP Free \| FileShrink | FileShrink | 59 | 47 | 149 | Yes | Yes | Yes | Yes |
 | `/pdf-to-png/` | **pdf to png** | PDF to PNG in 3 Steps - Free Online \| FileShrink | FileShrink | 48 | 37 | 151 | Yes | Yes | Yes | Yes |
-| `/percentage-calculator/` | **percentage calculator** | Percentage Calculator - Free Online | FileShrink | Percentage Calculator | 48 | 152 | Yes | Yes | Yes | Yes |
+| `/percentage-calculator/` | **percentage calculator** | Percentage Calculator - 4 Modes in 1, Free \| FileShrink | FileShrink | 55 | 48 | 152 | Yes | Yes | Yes | Yes |
 | `/plot-price-calculator/` | **plot price calculator** | Plot Price Calculator - Free Online | FileShrink | Plot Price Calculator | 48 | 146 | Yes | Yes | Yes | Yes |
 | `/png-to-jpg-converter/` | **png to jpg converter** | PNG to JPG Converter in 3 Steps - Free \| FileShrink | FileShrink | 51 | 47 | 154 | Yes | Yes | Yes | Yes |
-| `/pomodoro-timer/` | **pomodoro timer** | Pomodoro Timer - Free Online | FileShrink | Pomodoro Timer | 41 | 158 | Yes | Yes | Yes | Yes |
+| `/pomodoro-timer/` | **pomodoro timer** | Pomodoro Timer - 25/5 Study Sessions, Free \| FileShrink | FileShrink | 55 | 41 | 158 | Yes | Yes | Yes | Yes |
 | `/privacy-policy/` | **privacy policy** | Privacy Policy - FileShrink | Privacy Policy | 27 | 148 | Yes | Yes | Yes | Yes |
 | `/reduce-image-size-in-kb/` | **reduce image size in kb** | Reduce Image Size in KB (5 to 10000 KB) - Free \| FileShrink | FileShrink | 59 | 50 | 155 | Yes | Yes | Yes | Yes |
 | `/remove-pages-from-pdf/` | **remove pages from pdf** | Remove Pages from PDF in 3 Steps - Free \| FileShrink | FileShrink | 52 | 48 | 148 | Yes | Yes | Yes | Yes |
@@ -65,10 +65,10 @@
 | `/add-signature-to-pdf/` | **add signature to pdf** (Secondaries: sign pdf online, (*) sign pdf on mobile) | Add Signature to PDF in 3 Steps - Free \| FileShrink | Add Signature to PDF | 51 | 154 | Yes | Yes | Yes | Yes |
 | `/add-watermark-to-pdf/` | **add watermark to pdf** (Secondaries: (*) pdf watermark, (*) watermark pdf online) | Add Watermark to PDF in 3 Steps - Free \| FileShrink | Add Watermark to PDF | 51 | 148 | Yes | Yes | Yes | Yes |
 | `/loan-calculator/` | **loan calculator** (Secondaries: emi calculator, (*) loan payment calculator, (*) monthly payment calculator) | Loan Calculator - Free Online \| FileShrink | Loan Calculator | 42 | 154 | Yes | Yes | Yes | Yes |
-| `/average-calculator/` | **average calculator** (Secondaries: (*) mean median mode calculator, (*) average of numbers) | Average Calculator - Free Online \| FileShrink | Average Calculator | 45 | 150 | Yes | Yes | Yes | Yes |
+| `/average-calculator/` | **average calculator** (Secondaries: (*) mean median mode calculator, (*) average of numbers) | Average Calculator - 4 Stats in 1, Free Online \| FileShrink | Average Calculator | 59 | 150 | Yes | Yes | Yes | Yes |
 | `/discount-calculator/` | **discount calculator** (Secondaries: (*) sale price calculator, (*) percentage discount calculator) | Discount Calculator - Free Online \| FileShrink | Discount Calculator | 47 | 154 | Yes | Yes | Yes | Yes |
-| `/weighted-grade-calculator/` | **weighted grade calculator** (Secondaries: (*) weighted average calculator, (*) grade weight calculator) | Weighted Grade Calculator - Free Online \| FileShrink | Weighted Grade Calculator | 52 | 150 | Yes | Yes | Yes | Yes |
-| `/final-grade-calculator/` | **final grade calculator** (Secondaries: (*) final exam grade calculator, (*) what do i need on my final) | Final Grade Calculator - Free Online \| FileShrink | Final Grade Calculator | 49 | 151 | Yes | Yes | Yes | Yes |
+| `/weighted-grade-calculator/` | **weighted grade calculator** (Secondaries: (*) weighted average calculator, (*) grade weight calculator) | Weighted Grade Calculator in 2 Steps - Free \| FileShrink | Weighted Grade Calculator | 56 | 150 | Yes | Yes | Yes | Yes |
+| `/final-grade-calculator/` | **final grade calculator** (Secondaries: (*) final exam grade calculator, (*) what do i need on my final) | Final Grade Calculator in 2 Steps - Free Online \| FileShrink | Final Grade Calculator | 60 | 151 | Yes | Yes | Yes | Yes |
 | `/hijri-date-converter/` | **hijri date converter** (Secondaries: islamic date converter, english to hijri date) | Hijri Date Converter with ±2 Day Adjust - Free \| FileShrink | Hijri Date Converter | 59 | 151 | Yes | Yes | Yes | Yes |
 | `/wifi-qr-code-generator/` | **wifi qr code generator** (Secondaries: qr code generator, (*) wifi password qr code) | WiFi QR Code Generator (WPA2/WPA3) - Free \| FileShrink | Wi-Fi QR Code Generator | 54 | 149 | Yes | Yes | Yes | Yes |
 | `/barcode-generator/` | **barcode generator** (Secondaries: (*) barcode maker, (*) ean 13 barcode generator) | Barcode Generator - Code 128, EAN-13 & UPC Free \| FileShrink | Barcode Generator | 60 | 155 | Yes | Yes | Yes | Yes |
