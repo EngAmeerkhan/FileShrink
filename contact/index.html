@@ -230,7 +230,9 @@
 
         <p class="info-note"><strong>Please don't send your documents.</strong> FileShrink never needs your photo, CNIC, certificates or any other private file to help you. Describing the problem is enough, and it keeps your information safe.</p>
 
-        <h2>Send a message</h2>
+        <section class="contact-form-card" aria-labelledby="sendMessageHeading">
+        <h2 id="sendMessageHeading">Send a message</h2>
+        <p class="contact-form-intro">Fill in the form and press the button. Your email app will open with everything ready, so you only need to press send.</p>
         <form class="contact-form" id="contactForm" novalidate>
           <div class="form-group">
             <label for="contactName" class="form-label">Your name</label>
@@ -238,15 +240,19 @@
           </div>
           <div class="form-group">
             <label for="contactSubject" class="form-label">Subject</label>
-            <input type="text" id="contactSubject" name="subject" class="form-input" placeholder="For example: Problem with the PDF to JPG tool" required>
+            <input type="text" id="contactSubject" name="subject" class="form-input" placeholder="e.g. PDF to JPG not working" required>
           </div>
-          <div class="form-group">
+          <div class="form-group form-group-full">
             <label for="contactMessage" class="form-label">Message</label>
             <textarea id="contactMessage" name="message" class="form-textarea" placeholder="Write your message here..." required></textarea>
           </div>
           <p class="form-hint" id="contactError" role="alert" hidden>Please fill in your name, a subject and a message.</p>
-          <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Open in my email app</button>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Open in my email app</button>
+            <small>Or email <a href="mailto:itsameerkhan03477@gmail.com">itsameerkhan03477@gmail.com</a> directly.</small>
+          </div>
         </form>
+        </section>
         <script>
           (function () {
             var form = document.getElementById('contactForm');
