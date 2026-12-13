@@ -1761,7 +1761,7 @@ main:not(.home-main) > .container { max-width: 1040px; }
 .info-lead { font-size: 1.1rem !important; color: var(--text-main) !important; }
 .info-meta { font-size: 0.85rem !important; color: var(--text-light) !important; margin-bottom: 0.5rem !important; }
 .info-note { background-color: var(--warning-bg); border: 1px solid var(--warning-border); border-radius: var(--radius-md); padding: 0.9rem 1rem; color: var(--text-main) !important; }
-.form-hint { color: var(--danger, #dc2626) !important; font-size: 0.9rem; margin: 0; }
+.contact-form .form-hint { color: var(--danger, #dc2626); font-size: 0.9rem; margin: 0; }
 .cookie-text a { font-weight: 600; white-space: nowrap; }
 
 /* Homepage: About & trust links */
@@ -1790,3 +1790,109 @@ main:not(.home-main) > .container { max-width: 1040px; }
 .contact-form .form-actions small { color: var(--text-light); font-size: 0.85rem; }
 @media (max-width: 639px) { .contact-form .form-actions .btn { width: 100%; } }
 .contact-form .form-hint { grid-column: 1 / -1; }
+
+
+/* =========================================================
+   Consistency pack: components that were missing styles
+   ========================================================= */
+/* Field help text (non-error) */
+.form-hint { display: block; font-size: 0.8rem; color: var(--text-light); margin-top: 4px; line-height: 1.45; }
+
+/* Content section variants -> same card as .info-section */
+.calc-info-section, .calc-guide-section, .calc-faq-section, .faq-section, .related-tools, .related-tools-section, .calc-more-tools, .how-to-section {
+  background-color: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-lg);
+  padding: 1.5rem; margin-bottom: 1.5rem;
+}
+.calc-info-section h2, .calc-guide-section h2, .calc-faq-section h2, .faq-section h2, .related-tools h2, .related-tools-section h2, .calc-more-tools h2, .how-to-section h2 { margin-top: 0; margin-bottom: 1rem; font-size: 1.3rem; }
+.calc-info-section h3, .calc-guide-section h3 { margin: 1.25rem 0 0.5rem 0; font-size: 1.05rem; }
+.calc-info-section p, .calc-guide-section p, .calc-faq-section p, .faq-section p { color: var(--text-muted); line-height: 1.7; }
+.calc-info-section ol, .calc-info-section ul { padding-left: 1.25rem; display: grid; gap: 0.4rem; color: var(--text-muted); }
+
+/* Related / more tools grids -> clean cards */
+.calc-related-grid, .related-tools-grid, .related-tools .tools-grid, .calc-tools-grid {
+  display: grid; grid-template-columns: 1fr; gap: 12px; margin: 0;
+}
+@media (min-width: 640px) { .calc-related-grid, .related-tools-grid, .related-tools .tools-grid, .calc-tools-grid { grid-template-columns: repeat(2, 1fr); } }
+.calc-related-card, .related-tool-card, .related-tools .tool-card, .calc-tool-link {
+  display: flex; flex-direction: column; gap: 4px; padding: 1rem 1.1rem; border: 1px solid var(--border-color);
+  border-radius: var(--radius-md); background-color: var(--bg-primary); text-decoration: none; color: inherit;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.calc-related-card:hover, .related-tool-card:hover, .related-tools .tool-card:hover, .calc-tool-link:hover { border-color: var(--primary); transform: translateY(-2px); text-decoration: none; }
+.calc-related-title, .related-tool-card h3, .related-tools .tool-card .tool-title, .calc-tool-link-title { font-size: 1rem; font-weight: 700; color: var(--text-main); margin: 0; }
+.calc-related-desc, .related-tool-card p, .related-tools .tool-card .tool-desc, .calc-tool-link-desc { font-size: 0.875rem; color: var(--text-muted); line-height: 1.5; margin: 0; }
+.related-tools .tool-card .tool-icon { color: var(--primary); margin-bottom: 4px; }
+
+/* How-to step grids */
+.steps-grid, .how-to-grid, .how-to-steps { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 768px) { .steps-grid, .how-to-grid, .how-to-steps { grid-template-columns: repeat(3, 1fr); } }
+.step-card, .how-to-step { padding: 1.1rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background-color: var(--bg-primary); }
+.step-card h3, .how-to-step h3 { font-size: 1rem; margin: 0.6rem 0 0.35rem 0; }
+.step-card p, .how-to-step p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.55; margin: 0; }
+.step-card .step-number, .how-to-step .step-badge {
+  display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 50%;
+  background-color: var(--primary-light); color: var(--primary); font-weight: 800; font-size: 0.9rem;
+}
+
+/* FAQ accordion */
+.faq-accordion { display: grid; gap: 10px; }
+.faq-accordion details { border: 1px solid var(--border-color); border-radius: var(--radius-md); background-color: var(--bg-primary); padding: 0; }
+.faq-accordion summary { cursor: pointer; padding: 0.9rem 1rem; font-weight: 600; color: var(--text-main); list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+.faq-accordion summary::-webkit-details-marker { display: none; }
+.faq-accordion summary::after { content: "+"; color: var(--primary); font-weight: 700; font-size: 1.2rem; line-height: 1; }
+.faq-accordion details[open] summary::after { content: "−"; }
+.faq-accordion .faq-answer { padding: 0 1rem 1rem 1rem; color: var(--text-muted); line-height: 1.65; }
+.faq-accordion .faq-answer p { margin: 0; }
+.faq-section .faq-item, .calc-faq-section .faq-item { padding: 0.9rem 0; border-bottom: 1px solid var(--border-color); }
+.faq-section .faq-item:last-child, .calc-faq-section .faq-item:last-child { border-bottom: none; }
+
+/* Buttons that had no style */
+.calc-btn-primary, .calc-btn-secondary, .calc-reset-btn, .btn-outline {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: inherit; font-weight: 600;
+  font-size: 0.95rem; padding: 10px 18px; min-height: 44px; border-radius: var(--radius-md); cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.calc-btn-primary { background-color: var(--primary); color: #fff; border: 1px solid var(--primary); }
+.calc-btn-primary:hover { background-color: var(--primary-hover, #1d4ed8); }
+.calc-btn-secondary, .calc-reset-btn { background-color: var(--bg-subtle); color: var(--text-main); border: 1px solid var(--border-color); }
+.calc-btn-secondary:hover, .calc-reset-btn:hover { background-color: var(--border-color); }
+.calc-reset-btn { min-height: 32px; }
+.btn-outline { background-color: transparent; color: var(--primary); border: 1.5px dashed var(--primary); }
+.btn-outline:hover { background-color: var(--primary-light); }
+
+/* Calculator results: make the answer stand out */
+.calc-result-value, .calc-result-hero { display: block; font-size: 2.1rem; font-weight: 800; line-height: 1.15; color: var(--primary); margin: 0.25rem 0 0.4rem 0; letter-spacing: -0.01em; }
+.calc-result-label { display: block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); }
+.calc-result-subtext { display: block; font-size: 0.875rem; color: var(--text-muted); margin-top: 4px; }
+.calc-formula-display, .calc-formula-block, .calc-formula-caption { display: block; margin-top: 0.75rem; padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); background-color: var(--bg-subtle); color: var(--text-muted); font-size: 0.85rem; line-height: 1.5; }
+.prop-stat-item { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; padding: 0.4rem 0.75rem; }
+.calc-result-card { padding: 1rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background-color: var(--bg-primary); }
+
+/* Status banners */
+.error-banner, .success-banner { padding: 0.8rem 1rem; border-radius: var(--radius-md); font-size: 0.9rem; line-height: 1.5; margin: 0.75rem 0; }
+.error-banner { background-color: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.35); color: var(--danger, #dc2626); }
+.success-banner { background-color: rgba(22, 163, 74, 0.1); border: 1px solid rgba(22, 163, 74, 0.35); color: var(--success, #16a34a); }
+.privacy-note { color: var(--text-muted); font-size: 0.85rem; }
+.hijri-honest-note { display: flex; align-items: flex-start; gap: 6px; color: var(--text-muted); font-size: 0.85rem; line-height: 1.5; margin-top: 0.75rem; }
+
+/* Form controls without styles */
+.form-control { width: 100%; padding: 10px 12px; min-height: 44px; font: inherit; color: var(--text-main); background-color: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-sm); }
+.form-control:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-light); }
+.calc-form-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+@media (min-width: 640px) { .calc-form-grid { grid-template-columns: repeat(3, 1fr); } }
+.duplicate-checkbox-label, .pdf-checkbox-label { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-size: 0.9rem; }
+
+/* Toggle switch */
+.toggle-row { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; }
+.toggle-switch { position: relative; display: inline-block; width: 40px; height: 22px; flex-shrink: 0; }
+.toggle-switch input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; z-index: 1; }
+.toggle-slider { position: absolute; inset: 0; border-radius: 999px; background-color: var(--border-color); transition: background-color 0.15s ease; }
+.toggle-slider::before { content: ""; position: absolute; width: 16px; height: 16px; left: 3px; top: 3px; border-radius: 50%; background-color: #fff; transition: transform 0.15s ease; }
+.toggle-switch input:checked + .toggle-slider { background-color: var(--primary); }
+.toggle-switch input:checked + .toggle-slider::before { transform: translateX(18px); }
+.toggle-switch input:focus-visible + .toggle-slider { box-shadow: 0 0 0 3px var(--primary-light); }
+
+/* Last-section spacing on tool pages */
+main .container > section:last-child, main .container > .info-section:last-child { margin-bottom: 0; }
+.text-actions-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 0.75rem; }
+.what-if-header { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; }
