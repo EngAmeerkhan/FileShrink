@@ -83,8 +83,8 @@
         const parent = this.closest('.nav-item-dropdown');
         if (!parent) return;
 
-        // If screen width is <= 1099px, handle accordion toggle
-        if (window.innerWidth <= 1099 || window.matchMedia('(max-width: 1099px)').matches) {
+        // If screen width is <= 1179px, handle accordion toggle
+        if (window.innerWidth <= 1179 || window.matchMedia('(max-width: 1179px)').matches) {
           e.preventDefault();
           const isOpen = parent.classList.contains('is-open');
           document.querySelectorAll('.nav-item-dropdown.is-open').forEach(item => {
