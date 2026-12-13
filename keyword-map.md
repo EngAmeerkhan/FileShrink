@@ -26,20 +26,20 @@
 | `/cover-letter-generator/` | **cover letter generator** | Cover Letter Generator - Free Online | FileShrink | Cover Letter Generator | 49 | 145 | Yes | Yes | Yes | Yes |
 | `/extract-pages-from-pdf/` | **extract pages from pdf** | Extract Pages from PDF in 3 Steps - Free \| FileShrink | FileShrink | 53 | 49 | 153 | Yes | Yes | Yes | Yes |
 | `/gpa-calculator/` | **gpa calculator** | GPA Calculator - Free Online | FileShrink | GPA Calculator | 41 | 152 | Yes | Yes | Yes | Yes |
-| `/heic-to-jpg/` | **heic to jpg** | HEIC to JPG - Free Online | FileShrink | HEIC to JPG | 38 | 146 | Yes | Yes | Yes | Yes |
+| `/heic-to-jpg/` | **heic to jpg** | HEIC to JPG in 3 Steps - Free Online \| FileShrink | FileShrink | 49 | 38 | 146 | Yes | Yes | Yes | Yes |
 | `/house-construction-cost-calculator/` | **house construction cost calculator** | House Construction Cost Calculator - Free | FileShrink | House Construction Cost Calculator | 54 | 145 | Yes | Yes | Yes | Yes |
-| `/images-to-pdf/` | **images to pdf** | Images to PDF - Free Online | FileShrink | Images to PDF | 40 | 152 | Yes | Yes | Yes | Yes |
+| `/images-to-pdf/` | **images to pdf** | Images to PDF - A4 or Fit to Photo, Free \| FileShrink | FileShrink | 53 | 40 | 152 | Yes | Yes | Yes | Yes |
 | `/` | **free online tools** | Free Online Tools for Image, PDF & Students | FileShrink | Free Online Tools for Files, Students &amp; Daily Tasks | 56 | 158 | Yes | Yes | Yes | Yes |
 | `/installment-calculator/` | **installment calculator** | Installment Calculator - Free Online | FileShrink | Installment Calculator | 49 | 146 | Yes | Yes | Yes | Yes |
-| `/jpeg-to-png/` | **jpeg to png** | JPEG to PNG - Free Online | FileShrink | JPEG to PNG | 38 | 146 | Yes | Yes | Yes | Yes |
+| `/jpeg-to-png/` | **jpeg to png** | JPEG to PNG in 3 Steps - Free Online \| FileShrink | FileShrink | 49 | 38 | 146 | Yes | Yes | Yes | Yes |
 | `/merge-pdf-files/` | **merge pdf files** | Merge PDF Files - Combine 2 or More PDFs Free \| FileShrink | FileShrink | 58 | 42 | 150 | Yes | Yes | Yes | Yes |
 | `/passport-photo-size-in-pixels/` | **passport photo size in pixels** | Passport Photo Size in Pixels (35x45mm) - Free \| FileShrink | FileShrink | 59 | 56 | 145 | Yes | Yes | Yes | Yes |
 | `/payment-receipt-format/` | **payment receipt format** | Payment Receipt Format - Free Online | FileShrink | Payment Receipt Format | 49 | 155 | Yes | Yes | Yes | Yes |
-| `/pdf-to-jpg-converter/` | **pdf to jpg converter** | PDF to JPG Converter - Free Online | FileShrink | PDF to JPG Converter | 47 | 149 | Yes | Yes | Yes | Yes |
-| `/pdf-to-png/` | **pdf to png** | PDF to PNG - Free Online | FileShrink | PDF to PNG | 37 | 151 | Yes | Yes | Yes | Yes |
+| `/pdf-to-jpg-converter/` | **pdf to jpg converter** | PDF to JPG Converter - All Pages in 1 ZIP Free \| FileShrink | FileShrink | 59 | 47 | 149 | Yes | Yes | Yes | Yes |
+| `/pdf-to-png/` | **pdf to png** | PDF to PNG in 3 Steps - Free Online \| FileShrink | FileShrink | 48 | 37 | 151 | Yes | Yes | Yes | Yes |
 | `/percentage-calculator/` | **percentage calculator** | Percentage Calculator - Free Online | FileShrink | Percentage Calculator | 48 | 152 | Yes | Yes | Yes | Yes |
 | `/plot-price-calculator/` | **plot price calculator** | Plot Price Calculator - Free Online | FileShrink | Plot Price Calculator | 48 | 146 | Yes | Yes | Yes | Yes |
-| `/png-to-jpg-converter/` | **png to jpg converter** | PNG to JPG Converter - Free Online | FileShrink | PNG to JPG Converter | 47 | 154 | Yes | Yes | Yes | Yes |
+| `/png-to-jpg-converter/` | **png to jpg converter** | PNG to JPG Converter in 3 Steps - Free \| FileShrink | FileShrink | 51 | 47 | 154 | Yes | Yes | Yes | Yes |
 | `/pomodoro-timer/` | **pomodoro timer** | Pomodoro Timer - Free Online | FileShrink | Pomodoro Timer | 41 | 158 | Yes | Yes | Yes | Yes |
 | `/privacy-policy/` | **privacy policy** | Privacy Policy - FileShrink | Privacy Policy | 27 | 148 | Yes | Yes | Yes | Yes |
 | `/reduce-image-size-in-kb/` | **reduce image size in kb** | Reduce Image Size in KB (5 to 10000 KB) - Free \| FileShrink | FileShrink | 59 | 50 | 155 | Yes | Yes | Yes | Yes |
@@ -48,8 +48,8 @@
 | `/signature-resizer/` | **signature resizer** | Signature Resizer 140x60 & 200x80 - Free Online \| FileShrink | FileShrink | 60 | 44 | 144 | Yes | Yes | Yes | Yes |
 | `/split-pdf/` | **split pdf** | Split PDF in 3 Steps - Free Online \| FileShrink | FileShrink | 47 | 36 | 145 | Yes | Yes | Yes | Yes |
 | `/terms/` | **terms of service** | Terms of Service - FileShrink | Terms of Service | 29 | 48 | Yes | Yes | Yes | Yes |
-| `/webp-to-jpg/` | **webp to jpg** | WebP to JPG - Free Online | FileShrink | WebP to JPG | 38 | 149 | Yes | Yes | Yes | Yes |
-| `/webp-to-png/` | **webp to png** | WebP to PNG - Free Online | FileShrink | WebP to PNG | 38 | 141 | Yes | Yes | Yes | Yes |
+| `/webp-to-jpg/` | **webp to jpg** | WebP to JPG in 3 Steps - Free Online \| FileShrink | FileShrink | 49 | 38 | 149 | Yes | Yes | Yes | Yes |
+| `/webp-to-png/` | **webp to png** | WebP to PNG in 3 Steps - Free Online \| FileShrink | FileShrink | 49 | 38 | 141 | Yes | Yes | Yes | Yes |
 | `/text-to-handwriting-converter/` | **text to handwriting converter** (Secondaries: convert text to handwriting, text to handwriting, handwriting generator, assignment handwriting generator) | Text to Handwriting Converter - Free Online \| FileShrink | Text to Handwriting Converter | 57 | 154 | Yes | Yes | Yes | Yes |
 | `/youtube-thumbnail-size/` | **youtube thumbnail size** (Secondary: youtube thumbnail maker) | YouTube Thumbnail Size 16:9 Maker - Free \| FileShrink | YouTube Thumbnail Size | 53 | 145 | Yes | Yes | Yes | Yes |
 | `/instagram-profile-picture-size/` | **instagram profile picture size** (Secondary: instagram post size) | Instagram Profile Picture Size (1:1) - Free \| FileShrink | Instagram Profile Picture Size | 56 | 142 | Yes | Yes | Yes | Yes |
@@ -69,7 +69,7 @@
 | `/discount-calculator/` | **discount calculator** (Secondaries: (*) sale price calculator, (*) percentage discount calculator) | Discount Calculator - Free Online \| FileShrink | Discount Calculator | 47 | 154 | Yes | Yes | Yes | Yes |
 | `/weighted-grade-calculator/` | **weighted grade calculator** (Secondaries: (*) weighted average calculator, (*) grade weight calculator) | Weighted Grade Calculator - Free Online \| FileShrink | Weighted Grade Calculator | 52 | 150 | Yes | Yes | Yes | Yes |
 | `/final-grade-calculator/` | **final grade calculator** (Secondaries: (*) final exam grade calculator, (*) what do i need on my final) | Final Grade Calculator - Free Online \| FileShrink | Final Grade Calculator | 49 | 151 | Yes | Yes | Yes | Yes |
-| `/hijri-date-converter/` | **hijri date converter** (Secondaries: islamic date converter, english to hijri date) | Hijri Date Converter - Free Online \| FileShrink | Hijri Date Converter | 47 | 151 | Yes | Yes | Yes | Yes |
+| `/hijri-date-converter/` | **hijri date converter** (Secondaries: islamic date converter, english to hijri date) | Hijri Date Converter with ±2 Day Adjust - Free \| FileShrink | Hijri Date Converter | 59 | 151 | Yes | Yes | Yes | Yes |
 | `/wifi-qr-code-generator/` | **wifi qr code generator** (Secondaries: qr code generator, (*) wifi password qr code) | Wi-Fi QR Code Generator - Free Online \| FileShrink | Wi-Fi QR Code Generator | 50 | 149 | Yes | Yes | Yes | Yes |
 | `/barcode-generator/` | **barcode generator** (Secondaries: (*) barcode maker, (*) ean 13 barcode generator) | Barcode Generator - Free Online \| FileShrink | Barcode Generator | 44 | 155 | Yes | Yes | Yes | Yes |
 | `/whatsapp-link-generator/` | **whatsapp link generator** (Secondaries: (*) whatsapp chat link, (*) click to chat link) | WhatsApp Link Generator - Free Online \| FileShrink | WhatsApp Link Generator | 50 | 153 | Yes | Yes | Yes | Yes |
