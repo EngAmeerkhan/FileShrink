@@ -30,6 +30,11 @@
   --warning: #d97706;
   --warning-bg: #fffbeb;
   --warning-border: #fde68a;
+  --bg-body: var(--bg-primary);
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
 
   --danger: #dc2626;
   --danger-bg: #fef2f2;
@@ -1686,3 +1691,25 @@ a:hover, a:focus-visible {
 .steps-flow { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); }
 .steps-flow .step-connector { flex: 1; height: 2px; min-width: 12px; background-color: var(--border-color); border-radius: 2px; }
 .steps-flow .step-item { flex-shrink: 0; }
+
+/* Header for calc-style pages: match the standard centred page intro */
+.calc-main-container { flex: 1 0 auto; padding-top: 1rem; padding-bottom: 2.5rem; }
+.calc-header-section { text-align: center; margin-bottom: 1.25rem; }
+.calc-subtitle { font-size: 1.05rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 1rem auto; }
+.calc-privacy-line { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 0.8125rem; color: var(--text-muted); background-color: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 8px 14px; margin: 0; text-align: center; }
+.calc-privacy-line svg { color: var(--primary); flex-shrink: 0; }
+
+/* Notice box (shared: text tools, invoice, quotation) */
+.text-tool-note { display: flex; align-items: flex-start; gap: 0.625rem; padding: 0.875rem 1rem; background-color: var(--warning-bg); border: 1px solid var(--warning-border); border-radius: var(--radius-md); font-size: 0.875rem; line-height: 1.5; color: var(--text-main); }
+.text-tool-note svg { flex-shrink: 0; margin-top: 2px; color: var(--warning); }
+
+/* Info pages (About, Contact, Privacy, Terms): readable centred column */
+.info-page { max-width: 760px; margin-left: auto; margin-right: auto; }
+
+/* Keep breadcrumbs on one line; shorten the current page name with an ellipsis */
+.breadcrumbs ol, .calc-breadcrumbs ol, .breadcrumb-list { flex-wrap: nowrap; min-width: 0; }
+.breadcrumbs li, .calc-breadcrumbs li, .breadcrumb-item { flex-shrink: 0; white-space: nowrap; }
+.breadcrumbs li:last-child, .calc-breadcrumbs li:last-child, .breadcrumb-item:last-child {
+  display: block; flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis;
+}
+.breadcrumbs li:last-child::before, .calc-breadcrumbs li:last-child::before, .breadcrumb-item:last-child::before { margin-right: 6px; }
