@@ -2,6 +2,7 @@
 
 | Page URL | Primary Keyword | Page Title | H1 | Title Len | Desc Len | In Slug | In Title | In H1 | In Desc |
 |---|---|---|---|---|---|---|---|---|---|
+| `/` (homepage) | **compress image and pdf** (secondary: free online tools, reduce file size, compress image to kb, compress pdf to kb) | Compress Image and PDF to KB - 70+ Free Tools \| FileShrink | Compress Image and PDF to Exact KB, Free | 58 | 151 | n/a (homepage) | Yes | Yes | Yes |
 | `/about/` | **about fileshrink** | About Us - Free File Compression | FileShrink | About FileShrink | 45 | 141 | Yes | No | Yes | Yes |
 | `/add-page-numbers-to-pdf/` | **add page numbers to pdf** | Add Page Numbers to PDF - Free Online | FileShrink | Add Page Numbers to PDF | 50 | 155 | Yes | Yes | Yes | Yes |
 | `/assignment-cover-page/` | **assignment cover page** | Assignment Cover Page - Free Online | FileShrink | Assignment Cover Page | 48 | 143 | Yes | Yes | Yes | Yes |

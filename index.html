@@ -3,23 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free Online Tools for Image, PDF & Students | FileShrink</title>
-  <meta name="description" content="Compress images and PDFs to exact KB, convert formats, calculate GPA, and generate receipts online. Free online tools with zero file upload to servers.">
+  <title>Compress Image and PDF to KB - 70+ Free Tools | FileShrink</title>
+  <meta name="description" content="Compress image and PDF files to the exact KB size your form needs. Plus 70+ free tools: converters, GPA calculators and receipts. No signup, no upload.">
   <link rel="canonical" href="https://fileshrink.vercel.app/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="FileShrink">
+  <meta name="theme-color" content="#2563eb">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <meta name="robots" content="index, follow">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
 
   <!-- Open Graph / Social Meta -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://fileshrink.vercel.app/">
-  <meta property="og:title" content="Free Online Tools for Image, PDF & Students | FileShrink">
-  <meta property="og:description" content="Compress images and PDFs to exact KB, convert formats, calculate GPA & CGPA, and generate receipts online. Free, secure browser tools with zero data uploaded.">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="FileShrink">
+  <meta property="og:url" content="https://fileshrink.vercel.app/">
+  <meta property="og:title" content="Compress Image and PDF to Exact KB - 70+ Free Tools">
+  <meta property="og:description" content="Compress image and PDF files to the exact KB size your form needs. Plus 70+ free tools: converters, GPA calculators and receipts. No signup, no upload.">
+  <meta property="og:image" content="https://fileshrink.vercel.app/assets/images/fileshrink-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="FileShrink: compress image and PDF to exact KB, free with no signup">
 
   <!-- Twitter Meta -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Free Online Tools for Image, PDF & Students | FileShrink">
-  <meta name="twitter:description" content="Compress images and PDFs to exact KB, convert formats, calculate GPA & CGPA, and generate receipts online. Free, secure browser tools with zero data uploaded.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Compress Image and PDF to Exact KB - 70+ Free Tools">
+  <meta name="twitter:description" content="Compress image and PDF files to the exact KB size your form needs. Plus 70+ free tools: converters, GPA calculators and receipts. No signup, no upload.">
+  <meta name="twitter:image" content="https://fileshrink.vercel.app/assets/images/fileshrink-og.jpg">
+  <meta name="twitter:image:alt" content="FileShrink: compress image and PDF to exact KB, free with no signup">
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="/css/style.css">
@@ -210,6 +221,13 @@
       margin: 0;
     }
 
+    /* Why FileShrink section */
+    .home-about p { color: var(--text-muted); line-height: 1.65; margin: 0 0 0.9rem 0; }
+    .home-about h3 { font-size: 1.05rem; margin: 1.1rem 0 0.35rem 0; }
+    .home-figure { margin: 0 auto 1.25rem auto; max-width: 640px; }
+    .home-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid var(--border-color); }
+    .home-popular a { font-weight: 600; }
+
     @media (max-width: 599px) {
       .trust-strip {
         grid-template-columns: 1fr;
@@ -227,59 +245,137 @@
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://fileshrink.vercel.app/#organization",
-        "name": "FileShrink",
-        "url": "https://fileshrink.vercel.app/",
-        "logo": "https://fileshrink.vercel.app/favicon.svg",
-        "email": "itsameerkhan03477@gmail.com"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://fileshrink.vercel.app/#organization",
+      "name": "FileShrink",
+      "url": "https://fileshrink.vercel.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://fileshrink.vercel.app/#logo",
+        "url": "https://fileshrink.vercel.app/assets/images/logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "FileShrink"
       },
-      {
-        "@type": "WebSite",
-        "@id": "https://fileshrink.vercel.app/#website",
-        "url": "https://fileshrink.vercel.app/",
-        "name": "FileShrink",
-        "description": "Free online tools for file compression, format conversions, student calculators, and document utilities.",
-        "publisher": {
-          "@id": "https://fileshrink.vercel.app/#organization"
-        }
+      "image": {
+        "@id": "https://fileshrink.vercel.app/#logo"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://fileshrink.vercel.app/#faq",
-        "mainEntity": [
+      "email": "itsameerkhan03477@gmail.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fileshrink.vercel.app/#website",
+      "url": "https://fileshrink.vercel.app/",
+      "name": "FileShrink",
+      "inLanguage": "en",
+      "description": "Free online tools to compress image and PDF files to an exact KB size, convert formats, and use student and business calculators.",
+      "publisher": {
+        "@id": "https://fileshrink.vercel.app/#organization"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://fileshrink.vercel.app/#primaryimage",
+      "url": "https://fileshrink.vercel.app/assets/images/fileshrink-og.jpg",
+      "contentUrl": "https://fileshrink.vercel.app/assets/images/fileshrink-og.jpg",
+      "width": 1200,
+      "height": 630,
+      "caption": "FileShrink: compress image and PDF to exact KB, free with no signup"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://fileshrink.vercel.app/#webpage",
+      "url": "https://fileshrink.vercel.app/",
+      "name": "Compress Image and PDF to KB - 70+ Free Tools | FileShrink",
+      "description": "Compress image and PDF files to the exact KB size your form needs. Plus 70+ free tools: converters, GPA calculators and receipts. No signup, no upload.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://fileshrink.vercel.app/#website"
+      },
+      "about": {
+        "@id": "https://fileshrink.vercel.app/#organization"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://fileshrink.vercel.app/#primaryimage"
+      },
+      "image": {
+        "@id": "https://fileshrink.vercel.app/#primaryimage"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
           {
-            "@type": "Question",
-            "name": "How does FileShrink shrink images and PDFs to an exact KB size?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "FileShrink uses browser canvas optimization to automatically balance dimensions and JPEG quality until the file meets your exact KB limit."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are my files uploaded to your servers?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. All files are compressed directly in your browser. Your photos, documents, and signatures never leave your phone or computer."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is FileShrink completely free to use?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, all tools on FileShrink are 100% free with no registration, no daily limits, and no watermarks."
-            }
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fileshrink.vercel.app/"
           }
         ]
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fileshrink.vercel.app/#faq",
+      "isPartOf": {
+        "@id": "https://fileshrink.vercel.app/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does FileShrink compress image and PDF files to an exact KB size?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For images, FileShrink lowers JPEG quality step by step, and reduces the width and height only if needed, until the photo is under your KB limit. For PDFs, it redraws each page at a smaller size until the whole file fits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my files uploaded to your servers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. When you compress image and PDF files here, everything happens in your browser. Your photos, documents, and signatures never leave your phone or computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is FileShrink completely free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every tool, including the ones that compress image and PDF files, is 100% free with no registration, no daily limits, and no watermarks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I compress an image to 50KB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open the Compress Image to 50KB tool, choose your photo and press Download when it is ready. If your form needs a different limit, use Reduce Image Size in KB and type any size you want."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use FileShrink on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can compress image and PDF files in Chrome, Safari and other modern browsers on Android phones, iPhones and computers. There is nothing to install."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I still select the text in a compressed PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. To reach small sizes, the PDF compressor turns each page into an image, so the text can no longer be selected or searched. Keep your original file if you need to edit the text later."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -420,8 +516,8 @@
 
       <!-- Hero Section -->
       <section class="hero-section">
-        <h1 class="hero-title">Free Online Tools for Files, Students &amp; Daily Tasks</h1>
-        <p class="hero-subtitle">Compress images &amp; PDFs to exact KB, convert formats, calculate GPA, and generate receipts — 100% free and private in your browser.</p>
+        <h1 class="hero-title">Compress Image and PDF to Exact KB, Free</h1>
+        <p class="hero-subtitle">Shrink photos, signatures and PDF forms to the size a portal asks for. Plus 70+ free tools to convert files, calculate GPA and make receipts, all inside your browser.</p>
         <p class="hero-usecases">Perfect for students, job applicants, exam portals, and everyday work.</p>
       </section>
 
@@ -1593,13 +1689,35 @@
         </div>
       </section>
 
+      <!-- Why FileShrink (SEO content) -->
+      <section class="info-section home-about" aria-labelledby="whyHeading">
+        <h2 id="whyHeading">Why Use FileShrink to Compress Image and PDF Files?</h2>
+        <figure class="home-figure">
+          <img src="/assets/images/compress-image-and-pdf.svg" alt="Compress image and PDF to exact KB: a 2.4 MB photo becomes 48 KB and a 3.1 MB PDF becomes 195 KB" width="1200" height="630" loading="lazy" decoding="async">
+        </figure>
+        <p>Online forms are strict. A job portal may reject a photo over 50 KB, and a university may only accept a PDF under 200 KB. FileShrink lets you compress image and PDF files to the exact KB size the form asks for, in a few seconds.</p>
+        <h3>Your files stay on your device</h3>
+        <p>Every tool runs inside your browser. Your photo, CNIC or signature is never uploaded to a server, so it stays private.</p>
+        <h3>The right size with the best quality</h3>
+        <p>The image compressor keeps as much quality as it can. It lowers quality step by step and only makes the photo smaller in width and height when it has to.</p>
+        <h3>More than a file compressor</h3>
+        <p>Besides the tools that compress image and PDF files, you can convert iPhone <a href="https://support.apple.com/en-us/116944" target="_blank" rel="noopener">HEIC photos</a>, WebP and PNG images, merge and split PDFs, make a passport size photo, work out your GPA or CGPA, and create invoices or rent receipts. Every tool is free, with no signup and no watermark.</p>
+        <p class="home-popular">Popular tools:
+          <a href="/compress-image-to-50kb/">Compress image to 50KB</a>,
+          <a href="/compress-pdf-to-200kb/">compress PDF to 200KB</a>,
+          <a href="/signature-resizer/">signature resizer</a>,
+          <a href="/cnic-front-and-back-in-one-page/">CNIC front and back in one page</a> and
+          <a href="/gpa-calculator/">GPA calculator</a>.
+        </p>
+      </section>
+
       <!-- How It Works Strip -->
       <section class="info-section" aria-labelledby="howItWorksHeading">
-        <h2 id="howItWorksHeading">How to Use FileShrink</h2>
+        <h2 id="howItWorksHeading">How to Compress Image and PDF Files with FileShrink</h2>
         <ol class="steps-list">
-          <li><strong>Select a Tool:</strong> Choose from our file compressors, converters, student calculators, or receipt generators.</li>
-          <li><strong>Input or Upload:</strong> Drop your file or fill in your values with fast, live browser-based processing.</li>
-          <li><strong>Download or Save:</strong> Get your optimized file, generated PDF, or calculated result immediately.</li>
+          <li><strong>Pick a size:</strong> Choose the limit your form needs from the size picker above, such as 50 KB for a photo or 200 KB for a PDF.</li>
+          <li><strong>Choose your file:</strong> Tap the button or drag your file in. FileShrink will compress image and PDF files on your own device in seconds.</li>
+          <li><strong>Download:</strong> Check the new size and press Download. For calculators and generators, just type your values and copy or print the result.</li>
         </ol>
       </section>
 
@@ -1613,16 +1731,28 @@
         <h2 id="homeFaqHeading">Frequently Asked Questions</h2>
         <div class="faq-list">
           <div class="faq-item">
-            <h3 class="faq-question">How does FileShrink shrink images and PDFs to an exact KB size?</h3>
-            <p class="faq-answer">FileShrink uses browser canvas optimization to automatically balance dimensions and JPEG quality until the file meets your exact KB limit.</p>
+            <h3 class="faq-question">How does FileShrink compress image and PDF files to an exact KB size?</h3>
+            <p class="faq-answer">For images, FileShrink lowers JPEG quality step by step, and reduces the width and height only if needed, until the photo is under your KB limit. For PDFs, it redraws each page at a smaller size until the whole file fits.</p>
           </div>
           <div class="faq-item">
             <h3 class="faq-question">Are my files uploaded to your servers?</h3>
-            <p class="faq-answer">No. All files are compressed directly in your browser. Your photos, documents, and signatures never leave your phone or computer.</p>
+            <p class="faq-answer">No. When you compress image and PDF files here, everything happens in your browser. Your photos, documents, and signatures never leave your phone or computer.</p>
           </div>
           <div class="faq-item">
             <h3 class="faq-question">Is FileShrink completely free to use?</h3>
-            <p class="faq-answer">Yes, all tools on FileShrink are 100% free with no registration, no daily limits, and no watermarks.</p>
+            <p class="faq-answer">Yes. Every tool, including the ones that compress image and PDF files, is 100% free with no registration, no daily limits, and no watermarks.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">How do I compress an image to 50KB?</h3>
+            <p class="faq-answer">Open the <a href="/compress-image-to-50kb/">Compress Image to 50KB</a> tool, choose your photo and press Download when it is ready. If your form needs a different limit, use <a href="/reduce-image-size-in-kb/">Reduce Image Size in KB</a> and type any size you want.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">Can I use FileShrink on my phone?</h3>
+            <p class="faq-answer">Yes. You can compress image and PDF files in Chrome, Safari and other modern browsers on Android phones, iPhones and computers. There is nothing to install.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">Can I still select the text in a compressed PDF?</h3>
+            <p class="faq-answer">No. To reach small sizes, the PDF compressor turns each page into an image, so the text can no longer be selected or searched. Keep your original file if you need to edit the text later.</p>
           </div>
         </div>
       </section>

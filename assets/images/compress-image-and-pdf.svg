@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t">
+  <title id="t">Compress image and PDF to an exact KB size with FileShrink</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eff6ff"/><stop offset="1" stop-color="#f8fafc"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1120" cy="70" r="160" fill="#2563eb" opacity="0.05"/>
+  <circle cx="80" cy="600" r="120" fill="#2563eb" opacity="0.05"/>
+
+  <!-- Brand -->
+  <g transform="translate(70 62)">
+    <rect width="56" height="56" rx="14" fill="#2563eb"/>
+    <g transform="scale(1.75)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 19.5A8.5 8.5 0 0 1 20.5 12h1.8a5 5 0 0 1 2.7 9.2"/><path d="M16 16v10"/><path d="m12 22 4 4 4-4"/>
+    </g>
+    <text x="74" y="40" font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a">FileShrink</text>
+  </g>
+
+  <!-- Headline -->
+  <g font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif">
+    <text x="70" y="236" font-size="60" font-weight="800" fill="#0f172a">Compress Image</text>
+    <text x="70" y="308" font-size="60" font-weight="800" fill="#0f172a">&amp; PDF to <tspan fill="#2563eb">Exact KB</tspan></text>
+    <text x="70" y="370" font-size="27" fill="#475569">For job, exam &amp; admission forms</text>
+    <g font-size="22" font-weight="700" fill="#16a34a">
+      <rect x="70" y="420" width="128" height="46" rx="23" fill="#dcfce7"/><text x="134" y="450" text-anchor="middle">Free</text>
+      <rect x="212" y="420" width="160" height="46" rx="23" fill="#dcfce7"/><text x="292" y="450" text-anchor="middle">No signup</text>
+      <rect x="386" y="420" width="164" height="46" rx="23" fill="#dcfce7"/><text x="468" y="450" text-anchor="middle">No upload</text>
+    </g>
+    <text x="70" y="540" font-size="22" fill="#64748b">70+ free tools · works on any phone or computer</text>
+  </g>
+
+  <!-- Row 1: photo -->
+  <g font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif">
+    <g filter="url(#sh)">
+      <rect x="640" y="110" width="220" height="190" rx="18" fill="#fff" stroke="#e2e8f0"/>
+    </g>
+    <rect x="662" y="130" width="176" height="104" rx="10" fill="#dbeafe"/>
+    <circle cx="806" cy="158" r="13" fill="#fbbf24"/>
+    <path d="M662 234 L712 172 L752 214 L780 188 L838 234 Z" fill="#60a5fa"/>
+    <text x="664" y="266" font-size="20" font-weight="700" fill="#0f172a">photo.jpg</text>
+    <text x="664" y="290" font-size="19" fill="#dc2626" font-weight="700">2.4 MB</text>
+
+    <line x1="878" y1="205" x2="958" y2="205" stroke="#2563eb" stroke-width="6" stroke-linecap="round" marker-end="url(#ah)"/>
+
+    <g filter="url(#sh)"><rect x="985" y="140" width="150" height="130" rx="16" fill="#fff" stroke="#bbf7d0" stroke-width="2"/></g>
+    <rect x="1003" y="157" width="114" height="62" rx="8" fill="#dbeafe"/>
+    <path d="M1003 219 L1035 181 L1059 205 L1076 190 L1117 219 Z" fill="#60a5fa"/>
+    <circle cx="1104" cy="174" r="8" fill="#fbbf24"/>
+    <text x="1005" y="254" font-size="22" font-weight="800" fill="#16a34a">48 KB ✓</text>
+  </g>
+
+  <!-- Row 2: PDF -->
+  <g font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif">
+    <g filter="url(#sh)"><rect x="640" y="340" width="220" height="190" rx="18" fill="#fff" stroke="#e2e8f0"/></g>
+    <rect x="662" y="360" width="176" height="104" rx="10" fill="#fee2e2"/>
+    <text x="750" y="425" text-anchor="middle" font-size="34" font-weight="800" fill="#dc2626">PDF</text>
+    <text x="664" y="496" font-size="20" font-weight="700" fill="#0f172a">form.pdf</text>
+    <text x="664" y="520" font-size="19" fill="#dc2626" font-weight="700">3.1 MB</text>
+
+    <line x1="878" y1="435" x2="958" y2="435" stroke="#2563eb" stroke-width="6" stroke-linecap="round" marker-end="url(#ah)"/>
+
+    <g filter="url(#sh)"><rect x="985" y="370" width="150" height="130" rx="16" fill="#fff" stroke="#bbf7d0" stroke-width="2"/></g>
+    <rect x="1003" y="387" width="114" height="62" rx="8" fill="#fee2e2"/>
+    <text x="1060" y="427" text-anchor="middle" font-size="24" font-weight="800" fill="#dc2626">PDF</text>
+    <text x="1001" y="484" font-size="22" font-weight="800" fill="#16a34a">195 KB ✓</text>
+  </g>
+</svg>
