@@ -1,5 +1,7 @@
 ---
-title: Your Post Title Here (keep it under 60 characters)
+title: Your Post Title Here (the big heading on the page)
+seo_title: Title for Google (optional, under 60 characters)
+breadcrumb: Short Name (optional)
 description: One or two sentences that sum up the post. Shown on Google and on the blog page. Aim for 120 to 160 characters.
 date: 2026-12-14
 keyword: main keyword you want to rank for

@@ -167,7 +167,17 @@ for (const p of posts) {
         </aside>` : '';
   const others = posts.filter((o) => o !== p).sort((a, b) => (b.tags.filter((t) => p.tags.includes(t)).length - a.tags.filter((t) => p.tags.includes(t)).length) || b.date.localeCompare(a.date)).slice(0, 3);
   const shareUrl = encodeURIComponent(SITE + p.url), shareText = encodeURIComponent(p.title);
-  const items = [['Home', '/'], ['Blog', '/blog/'], [p.title, p.url]];
+  const items = [['Home', '/'], ['Blog', '/blog/'], [p.breadcrumb || p.title, p.url]];
+  // FAQ schema from a 'Frequently asked questions' / 'FAQ' H2 with H3 questions
+  const faq = [];
+  const faqBlock = html.match(/<h2[^>]*>\s*(?:Frequently asked questions|FAQs?)\s*<\/h2>([\s\S]*?)(?=<h2|$)/i);
+  if (faqBlock) {
+    const re = /<h3[^>]*>([\s\S]*?)<\/h3>([\s\S]*?)(?=<h3|$)/g; let m;
+    while ((m = re.exec(faqBlock[1]))) {
+      const q = m[1].replace(/<[^>]+>/g, '').trim(), a = m[2].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+      if (q && a) faq.push({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } });
+    }
+  }
   const body = `${crumbs(items)}
 
       <article class="blog-post">
@@ -201,12 +211,13 @@ ${others.map(card).join('\n')}
       </section>` : ''}`;
   const jsonld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'BlogPosting', '@id': SITE + p.url + '#article', headline: p.title, description: p.description,
-      image: SITE + p.image, datePublished: p.date, dateModified: p.updated || p.date, inLanguage: 'en',
+      image: SITE + p.image, ...(p.seo_title ? { alternativeHeadline: p.seo_title } : {}), datePublished: p.date, dateModified: p.updated || p.date, inLanguage: 'en',
       author: { '@type': 'Person', name: AUTHOR, url: SITE + '/about/' },
       publisher: { '@type': 'Organization', name: 'FileShrink', logo: { '@type': 'ImageObject', url: SITE + '/assets/images/logo-512.png' } },
       mainEntityOfPage: SITE + p.url, keywords: [p.keyword, ...p.tags].filter(Boolean).join(', '), wordCount: p.words },
-    crumbLd(items)] };
-  write(path.join(DIST, 'blog', p.slug, 'index.html'), page({ title: `${p.title} | FileShrink Blog`.length <= 65 ? `${p.title} | FileShrink Blog` : p.title,
+    crumbLd(items), ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq }] : [])] };
+  const seoTitle = p.seo_title || (`${p.title} | FileShrink Blog`.length <= 65 ? `${p.title} | FileShrink Blog` : p.title);
+  write(path.join(DIST, 'blog', p.slug, 'index.html'), page({ title: seoTitle,
     desc: p.description, url: p.url, image: p.image, imageAlt: p.image_alt, type: 'article', jsonld, body,
     extraHead: `  <meta property="article:published_time" content="${p.date}">\n  <meta property="article:author" content="${AUTHOR}">\n` }));
 }

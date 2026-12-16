@@ -18,7 +18,9 @@ That's it. In 1 to 2 minutes your post is live at `fileshrink.vercel.app/blog/..
 
 | Field | Required | What it does |
 |---|---|---|
-| `title` | Yes | Post title and H1. Keep it under 60 characters. |
+| `title` | Yes | Post title and H1 (the big heading on the page). |
+| `seo_title` | No | The title Google shows, if you want it different from `title`. Keep it under 60 characters. |
+| `breadcrumb` | No | Short name for the breadcrumb trail (Home › Blog › …). |
 | `description` | Yes | Shown on Google and on post cards. 120 to 160 characters. |
 | `date` | Yes | Format `2026-12-14`. A future date keeps the post hidden until a build runs on or after that day. |
 | `keyword` | No | Your focus keyword (used in the page's SEO data). |
@@ -33,6 +35,7 @@ That's it. In 1 to 2 minutes your post is live at `fileshrink.vercel.app/blog/..
 
 ## Tips
 
+- A `## Frequently asked questions` section with `###` questions is turned into FAQ data for Google automatically.
 - Use `##` for main headings. Posts with 3 or more `##` headings get an automatic "On this page" contents box.
 - Link to at least one FileShrink tool in every post.
 - If something is wrong in the details block (for example a missing title), the site will not update and the previous version stays live. Check the Vercel deployment message to see which file needs fixing.
