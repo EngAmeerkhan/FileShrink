@@ -1968,3 +1968,9 @@ main .container > section:last-child, main .container > .info-section:last-child
 .home-blog-head h2 { margin: 0; }
 .home-blog-head a { font-weight: 600; white-space: nowrap; }
 .home-blog .blog-card { background-color: var(--bg-primary); }
+
+/* Tool page: link to related blog guides */
+.tool-guides { margin: 1.25rem 0 1rem; padding: 0.9rem 1.1rem; border: 1px solid var(--border-color); border-left: 4px solid var(--primary); border-radius: var(--radius-md); background-color: var(--bg-primary); }
+.tool-guides-title { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin: 0 0 0.35rem 0 !important; }
+.tool-guides ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.3rem; }
+.tool-guides a { font-weight: 600; }

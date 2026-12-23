@@ -284,6 +284,23 @@ const blogUrls = [{ loc: '/blog/', lastmod: posts[0]?.date || today, pr: '0.7' }
 sm = sm.replace('</urlset>', blogUrls.map((u) => `  <url>\n    <loc>${SITE}${u.loc}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${u.pr}</priority>\n  </url>\n`).join('') + '</urlset>');
 fs.writeFileSync(smPath, sm);
 
+// ---------- 7b. link tool pages back to their guides ----------
+const byTool = {};
+for (const p of posts) if (p.tool && /^\/[a-z0-9-]+\/$/.test(p.tool)) (byTool[p.tool] ||= []).push(p);
+for (const [tool, list] of Object.entries(byTool)) {
+  const file = path.join(DIST, tool, 'index.html');
+  if (!fs.existsSync(file)) continue;
+  let h = fs.readFileSync(file, 'utf8');
+  const block = `<div class="tool-guides">
+          <p class="tool-guides-title">Read the guide</p>
+          <ul>${list.slice(0, 3).map((p) => `<li><a href="${p.url}">${esc(p.title)}</a></li>`).join('')}</ul>
+        </div>
+        `;
+  if (h.includes('<p class="seo-related">')) h = h.replace('<p class="seo-related">', block + '<p class="seo-related">');
+  else continue;
+  fs.writeFileSync(file, h);
+}
+
 // ---------- 8. latest posts on the homepage ----------
 const homePath = path.join(DIST, 'index.html');
 let home = fs.readFileSync(homePath, 'utf8');
